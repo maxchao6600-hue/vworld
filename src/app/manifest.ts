@@ -1,0 +1,14 @@
+import type { MetadataRoute } from "next";
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: "VWORLD",
+    short_name: "VWORLD",
+    description: "VWORLD online casino and sports betting, written for readers in Malaysia. 18+.",
+    start_url: "/en",
+    display: "browser",
+    background_color: "#07090d",
+    theme_color: "#07090d",
+    lang: "en",
+  };
+}

@@ -1,0 +1,388 @@
+import Image from "next/image";
+import Link from "next/link";
+import { articles } from "@/content/articles";
+import { HomeGuide } from "@/components/home-guide";
+import {
+  categories,
+  experiencePoints,
+  fishingCards,
+  liveTables,
+  newsCovers,
+  promotions,
+  reasons,
+  recommended,
+  showcaseGames,
+  sportCards,
+  studioNames,
+  vipPoints,
+} from "@/content/lobby";
+import type { Locale } from "@/i18n/locales";
+import type { Dictionary } from "@/i18n/types";
+import { formatDate } from "@/lib/dates";
+import { articlePath, localePath, pagePaths } from "@/lib/routes";
+
+export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary }) {
+  const home = dict.home;
+  const featuredPromo = promotions[0];
+  const supportingPromos = promotions.slice(1);
+
+  return (
+    <div>
+      <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6 sm:pt-8">
+        <div className="relative overflow-hidden rounded-3xl">
+          <Image
+            src="/images/hero-casino.jpg"
+            alt={home.heroAlt}
+            fill
+            priority
+            sizes="(min-width: 1240px) 1200px, 100vw"
+            className="object-cover object-[70%_center]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/15" />
+          <div className="relative flex min-h-[460px] flex-col justify-end p-6 sm:min-h-[540px] sm:p-10 lg:max-w-2xl">
+            <p className="text-xs font-semibold tracking-[0.22em] text-brass uppercase">{home.kicker}</p>
+            <h1 className="mt-3 font-display text-4xl leading-tight font-semibold sm:text-6xl">{home.title}</h1>
+            <p className="mt-4 max-w-xl text-base leading-7 text-white/85">{home.lede}</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <GoldLink href={localePath(locale, pagePaths.getStarted)}>{dict.nav.register}</GoldLink>
+              <GhostLink href={localePath(locale, pagePaths.games)}>{home.playCta}</GhostLink>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <HomeGuide locale={locale} />
+
+      <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
+        <h2 className="font-display text-2xl font-semibold sm:text-3xl">{home.categoriesTitle}</h2>
+        <div className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
+          {categories.map((item) => (
+            <Link key={item.id} href={localePath(locale, item.href)} className="group">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
+                <Image
+                  src={item.image}
+                  alt={item.title[locale]}
+                  fill
+                  sizes="200px"
+                  className="object-cover transition duration-300 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/15 to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 p-3">
+                  <p className="font-display text-sm font-semibold">{item.title[locale]}</p>
+                  <p className="mt-1 text-xs leading-5 text-white/75">{item.body[locale]}</p>
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-[#0c1016] py-12">
+        <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
+          <SectionHead title={home.gamesTitle} href={localePath(locale, pagePaths.games)} cta={home.viewAll} />
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.showcaseNote}</p>
+          <div className="mt-5 flex snap-x gap-3 overflow-x-auto pb-2">
+            {showcaseGames.map((game) => {
+              const category = categories.find((item) => item.id === game.category);
+              return (
+                <Link key={game.image} href={localePath(locale, game.href)} className="w-40 shrink-0 snap-start sm:w-52">
+                  <div className="relative aspect-square overflow-hidden rounded-2xl">
+                    <Image src={game.image} alt={game.name[locale]} fill sizes="208px" className="object-cover" />
+                  </div>
+                  <p className="mt-2 text-[11px] font-semibold tracking-wide text-brass uppercase">{home.sampleBadge}</p>
+                  <p className="text-sm font-semibold">{game.name[locale]}</p>
+                  <p className="text-xs text-muted">{category?.title[locale]}</p>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
+        <SectionHead title={home.recommendedTitle} href={localePath(locale, pagePaths.games)} cta={home.explore} />
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.recommendedLede}</p>
+        <div className="mt-5 grid gap-3 md:grid-cols-4">
+          {recommended.map((item, index) => (
+            <Link
+              key={item.image}
+              href={localePath(locale, item.href)}
+              className={`group relative overflow-hidden rounded-3xl ${index === 0 ? "min-h-72 md:col-span-2 md:row-span-2 md:min-h-[460px]" : "min-h-52"}`}
+            >
+              <Image src={item.image} alt={item.title[locale]} fill sizes={index === 0 ? "640px" : "320px"} className="object-cover transition duration-300 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/25 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-4">
+                <p className="text-[11px] font-semibold tracking-wide text-brass uppercase">{home.sampleBadge}</p>
+                <h3 className="font-display text-xl font-semibold">{item.title[locale]}</h3>
+                <p className="mt-1 text-sm text-white/80">{item.body[locale]}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-[#10151d] py-12">
+        <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
+          <SectionHead title={home.liveTitle} href={localePath(locale, pagePaths.live)} cta={home.liveCta} />
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.liveLede}</p>
+          <div className="mt-5 grid gap-3 lg:grid-cols-5">
+            <div className="relative min-h-[280px] overflow-hidden rounded-3xl lg:col-span-3 lg:min-h-[460px]">
+              <Image src="/images/live-banner.jpg" alt={home.liveTitle} fill sizes="800px" className="object-cover" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
+              <p className="absolute bottom-5 left-5 font-display text-2xl font-semibold">{home.liveTitle}</p>
+            </div>
+            <div className="grid gap-3 lg:col-span-2">
+              {liveTables.map((table) => (
+                <Link key={table.image} href={localePath(locale, pagePaths.live)} className="grid grid-cols-[112px_1fr] overflow-hidden rounded-2xl bg-[#0c1016]">
+                  <div className="relative h-28">
+                    <Image src={table.image} alt={table.title[locale]} fill sizes="112px" className="object-cover" />
+                  </div>
+                  <div className="flex flex-col justify-center px-4">
+                    <h3 className="font-display text-lg font-semibold">{table.title[locale]}</h3>
+                    <p className="mt-1 text-xs leading-5 text-muted">{table.body[locale]}</p>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="relative overflow-hidden py-12">
+        <Image src="/images/sports-banner.jpg" alt="" fill sizes="100vw" className="object-cover opacity-30" />
+        <div className="absolute inset-0 bg-[#07090d]/75" />
+        <div className="relative mx-auto w-full max-w-[1240px] px-4 sm:px-6">
+          <SectionHead title={home.sportsTitle} href={localePath(locale, pagePaths.sports)} cta={home.sportsCta} />
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-white/80">{home.sportsLede}</p>
+          <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
+            {sportCards.map((sport) => (
+              <Link key={sport.image} href={localePath(locale, pagePaths.sports)} className="group">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl">
+                  <Image src={sport.image} alt={sport.title[locale]} fill sizes="280px" className="object-cover transition duration-300 group-hover:scale-105" />
+                </div>
+                <h3 className="mt-2 font-display text-lg font-semibold">{sport.title[locale]}</h3>
+              </Link>
+            ))}
+          </div>
+          <p className="mt-4 max-w-2xl text-xs leading-5 text-muted">{home.sportsNote}</p>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
+        <SectionHead title={home.fishingTitle} href={localePath(locale, pagePaths.fishing)} cta={home.fishingCta} />
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.fishingLede}</p>
+        <div className="mt-5 grid gap-3 lg:grid-cols-5">
+          <div className="relative min-h-[320px] overflow-hidden rounded-3xl lg:col-span-3">
+            <Image src="/images/fish-banner.jpg" alt={home.fishingTitle} fill sizes="800px" className="object-cover" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
+            <p className="absolute bottom-5 left-5 text-[11px] font-semibold tracking-wide text-brass uppercase">{home.sampleBadge}</p>
+          </div>
+          <div className="grid gap-3 lg:col-span-2">
+            {fishingCards.map((card) => (
+              <Link key={card.image} href={localePath(locale, pagePaths.fishing)} className="relative min-h-40 overflow-hidden rounded-2xl">
+                <Image src={card.image} alt={card.title[locale]} fill sizes="400px" className="object-cover" />
+                <div className="absolute inset-0 bg-gradient-to-r from-black/75 to-transparent" />
+                <div className="absolute inset-y-0 left-0 flex max-w-[70%] flex-col justify-end p-4">
+                  <h3 className="font-display text-lg font-semibold">{card.title[locale]}</h3>
+                  <p className="mt-1 text-xs leading-5 text-white/80">{card.body[locale]}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#0c1016] py-12">
+        <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
+          <SectionHead title={home.promoTitle} href={localePath(locale, pagePaths.promotions)} cta={home.promosAll} />
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.promoLede}</p>
+          <div className="mt-5 grid gap-3 lg:grid-cols-2">
+            <Link href={localePath(locale, featuredPromo.href)} className="group relative min-h-[320px] overflow-hidden rounded-3xl lg:min-h-full">
+              <Image src={featuredPromo.image} alt={featuredPromo.title[locale]} fill sizes="640px" className="object-cover transition duration-300 group-hover:scale-105" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+              <div className="absolute inset-x-0 bottom-0 p-6">
+                <h3 className="font-display text-3xl font-semibold">{featuredPromo.title[locale]}</h3>
+                <p className="mt-2 max-w-md text-sm leading-6 text-white/80">{featuredPromo.body[locale]}</p>
+                <span className="mt-4 inline-flex text-sm font-semibold text-brass">{home.learnMore}</span>
+              </div>
+            </Link>
+            <div className="grid gap-3">
+              {supportingPromos.map((item) => (
+                <Link key={item.image} href={localePath(locale, item.href)} className="grid overflow-hidden rounded-2xl bg-[#141922] sm:grid-cols-[180px_1fr]">
+                  <div className="relative h-36 sm:h-full sm:min-h-32">
+                    <Image src={item.image} alt={item.title[locale]} fill sizes="180px" className="object-cover" />
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-display text-lg font-semibold">{item.title[locale]}</h3>
+                    <p className="mt-2 text-sm leading-6 text-muted">{item.body[locale]}</p>
+                    <span className="mt-3 inline-flex text-sm font-semibold text-brass">{home.learnMore}</span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
+        <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
+          <Image src="/images/experience-desk.jpg" alt={home.experienceTitle} fill sizes="640px" className="object-cover" />
+        </div>
+        <div>
+          <h2 className="font-display text-3xl font-semibold">{home.experienceTitle}</h2>
+          <p className="mt-3 text-sm leading-7 text-muted">{home.experienceLede}</p>
+          <div className="mt-6 grid gap-4">
+            {experiencePoints.map((point) => (
+              <div key={point.title.en} className="border-l-2 border-brass pl-4">
+                <h3 className="font-display text-lg font-semibold">{point.title[locale]}</h3>
+                <p className="mt-1 text-sm leading-6 text-muted">{point.body[locale]}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#07090d] py-12">
+        <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
+          <SectionHead title={home.providersTitle} href={localePath(locale, pagePaths.games)} cta={home.providersCta} />
+          <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">{home.providersNote}</p>
+          <ul className="mt-5 flex gap-3 overflow-x-auto pb-2">
+            {studioNames.map((name) => (
+              <li key={name} className="flex h-16 min-w-40 shrink-0 items-center justify-center rounded-xl bg-[#141922] px-5 text-sm font-semibold tracking-wide">
+                {name}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[280px_1fr_220px]">
+        <div className="relative mx-auto aspect-[3/4] w-56">
+          <Image src="/images/app-phone.jpg" alt={home.appAlt} fill sizes="224px" className="object-contain" />
+        </div>
+        <div>
+          <h2 className="font-display text-3xl font-semibold">{home.appTitle}</h2>
+          <p className="mt-3 text-sm leading-7 text-muted">{home.appBody}</p>
+          <GoldLink href={localePath(locale, pagePaths.download)} className="mt-6">
+            {home.appCta}
+          </GoldLink>
+        </div>
+        <div className="relative hidden min-h-64 overflow-hidden rounded-3xl lg:block">
+          <Image src="/images/mobile-screen.jpg" alt="" fill sizes="220px" className="object-cover" />
+        </div>
+      </section>
+
+      <section className="bg-[#10140c] py-12">
+        <div className="mx-auto grid w-full max-w-[1240px] gap-6 px-4 sm:px-6 lg:grid-cols-2">
+          <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
+            <Image src="/images/vip-lounge.jpg" alt={home.vipTitle} fill sizes="640px" className="object-cover" />
+          </div>
+          <div className="flex flex-col justify-center">
+            <h2 className="font-display text-3xl font-semibold">{home.vipTitle}</h2>
+            <p className="mt-3 text-sm leading-7 text-muted">{home.vipBody}</p>
+            <div className="mt-5 grid gap-3 sm:grid-cols-3 lg:grid-cols-1">
+              {vipPoints.map((point) => (
+                <div key={point.title.en}>
+                  <h3 className="font-display text-base font-semibold text-brass">{point.title[locale]}</h3>
+                  <p className="mt-1 text-sm leading-6 text-muted">{point.body[locale]}</p>
+                </div>
+              ))}
+            </div>
+            <GhostLink href={localePath(locale, pagePaths.vip)} className="mt-6 w-fit">
+              {home.vipCta}
+            </GhostLink>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
+        <h2 className="font-display text-3xl font-semibold">{home.whyTitle}</h2>
+        <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.whyLede}</p>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+          {reasons.map((item) => (
+            <article key={item.title.en} className="grid overflow-hidden rounded-3xl bg-[#141922] sm:grid-cols-[42%_1fr]">
+              <div className="relative h-40 sm:h-full sm:min-h-40">
+                <Image src={item.image} alt={item.title[locale]} fill sizes="280px" className="object-cover" />
+              </div>
+              <div className="p-5">
+                <h3 className="font-display text-xl font-semibold">{item.title[locale]}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted">{item.body[locale]}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="bg-[#0c1016] py-12">
+        <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
+          <SectionHead title={home.newsTitle} href={localePath(locale, pagePaths.news)} cta={home.newsAll} />
+          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.newsLede}</p>
+          <div className="mt-5 grid gap-3 md:grid-cols-3">
+            {articles.map((article, index) => (
+              <article key={article.slug} className="overflow-hidden rounded-3xl bg-[#141922]">
+                <div className="relative aspect-[16/9]">
+                  <Image src={newsCovers[index] ?? newsCovers[0]} alt={article.title[locale]} fill sizes="400px" className="object-cover" />
+                </div>
+                <div className="p-5">
+                  <time dateTime={article.date} className="text-xs text-muted">
+                    {formatDate(locale, article.date)}
+                  </time>
+                  <h3 className="mt-2 font-display text-xl font-semibold">{article.title[locale]}</h3>
+                  <p className="mt-2 text-sm leading-6 text-muted">{article.description[locale]}</p>
+                  <Link href={localePath(locale, articlePath(article.slug))} className="mt-4 inline-flex text-sm font-semibold text-brass">
+                    {home.readMore}
+                  </Link>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1240px] px-4 pb-14 sm:px-6">
+        <div className="relative overflow-hidden rounded-3xl">
+          <Image src="/images/cta-close.jpg" alt={home.closeAlt} fill sizes="1200px" className="object-cover object-center" />
+          <div className="absolute inset-0 bg-black/70" />
+          <div className="relative flex min-h-[340px] flex-col items-center justify-center px-6 py-12 text-center">
+            <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{home.closeTitle}</h2>
+            <p className="mt-4 max-w-lg text-sm leading-7 text-white/80">{home.closeLede}</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <GoldLink href={localePath(locale, pagePaths.getStarted)}>{dict.nav.register}</GoldLink>
+              <GhostLink href={localePath(locale, pagePaths.games)}>{home.playCta}</GhostLink>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function SectionHead({ title, href, cta }: { title: string; href: string; cta: string }) {
+  return (
+    <div className="flex items-end justify-between gap-4">
+      <h2 className="font-display text-2xl font-semibold sm:text-3xl">{title}</h2>
+      <Link href={href} className="shrink-0 text-sm font-semibold text-brass">
+        {cta}
+      </Link>
+    </div>
+  );
+}
+
+function GoldLink({ href, children, className = "" }: { href: string; children: string; className?: string }) {
+  return (
+    <Link href={href} className={`inline-flex items-center justify-center rounded-full bg-brass px-6 py-3 text-sm font-semibold text-[#14120c] ${className}`}>
+      {children}
+    </Link>
+  );
+}
+
+function GhostLink({ href, children, className = "" }: { href: string; children: string; className?: string }) {
+  return (
+    <Link
+      href={href}
+      className={`inline-flex items-center justify-center rounded-full border border-white/30 bg-black/30 px-6 py-3 text-sm font-semibold text-white ${className}`}
+    >
+      {children}
+    </Link>
+  );
+}
