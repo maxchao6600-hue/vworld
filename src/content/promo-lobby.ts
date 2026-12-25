@@ -197,7 +197,7 @@ export const promoClauses = [
 
 export const promoShows = [
   {
-    image: "/images/pr-show-welcome.jpg",
+    image: "/images/neon/gift.webp",
     href: "#welcome",
     title: { en: "What to look for first", zh: "先看什么" } satisfies Copy,
     body: {
@@ -206,7 +206,7 @@ export const promoShows = [
     } satisfies Copy,
   },
   {
-    image: "/images/pr-show-discover.jpg",
+    image: "/images/neon/orb.webp",
     href: pagePaths.games,
     title: { en: "Match the floor before the offer", zh: "先对上分区，再看优惠" } satisfies Copy,
     body: {
@@ -215,7 +215,7 @@ export const promoShows = [
     } satisfies Copy,
   },
   {
-    image: "/images/pr-show-loyalty.jpg",
+    image: "/images/neon/vip.webp",
     href: pagePaths.vip,
     title: { en: "A path, not a rate card", zh: "一条路径，不是比例表" } satisfies Copy,
     body: {
@@ -224,7 +224,7 @@ export const promoShows = [
     } satisfies Copy,
   },
   {
-    image: "/images/pr-show-season.jpg",
+    image: "/images/neon/gems.webp",
     href: "#season",
     title: { en: "A date makes it a campaign", zh: "有日期才算一场活动" } satisfies Copy,
     body: {

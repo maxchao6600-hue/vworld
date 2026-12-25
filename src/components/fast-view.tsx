@@ -160,7 +160,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/qg-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[center_45%]" />
+          <Image src="/images/neon/qg.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#07060a] via-[#2a0c14]/80 to-transparent" />
           <div className="relative flex min-h-[480px] flex-col justify-end p-6 sm:min-h-[560px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -194,7 +194,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section id="quick" className="scroll-mt-24 bg-[#12080c] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/qg-quick.jpg" alt={text.quickAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+            <Image src="/images/neon/dice.webp" alt={text.quickAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
           </div>
           <div>
             <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.badge}</p>
@@ -209,7 +209,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{text.diceLede}</p>
         <div className="mt-5 grid gap-3 lg:grid-cols-2">
           {fastDice.map((item) => (
-            <article key={item.image} className={`overflow-hidden rounded-2xl bg-[#1c1014] ${item.wide ? "lg:col-span-2 lg:grid lg:grid-cols-2" : ""}`}>
+            <article key={item.title.en} className={`overflow-hidden rounded-2xl bg-[#1c1014] ${item.wide ? "lg:col-span-2 lg:grid lg:grid-cols-2" : ""}`}>
               <div className={`relative ${item.wide ? "min-h-[240px] sm:min-h-[320px]" : "aspect-square"}`}>
                 <Image src={item.image} alt={item.title[locale]} fill sizes={item.wide ? "(min-width: 1024px) 600px, 100vw" : "(min-width: 1024px) 480px, 100vw"} className="object-cover" />
               </div>
@@ -247,7 +247,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section id="mechanics" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-start gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <div>
           <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
-            <Image src="/images/qg-mechanics.jpg" alt={text.mechanicsAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+            <Image src="/images/neon/controller.webp" alt={text.mechanicsAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
           </div>
           <h2 className="mt-5 font-display text-3xl font-semibold">{text.mechanicsTitle}</h2>
           <p className="mt-2 text-sm leading-7 text-muted">{text.mechanicsLede}</p>
@@ -269,7 +269,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
           <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{text.experiencesLede}</p>
           <div className="mt-8 grid gap-10">
             {fastExperiences.map((item, index) => (
-              <article key={item.image} className="grid items-center gap-6 lg:grid-cols-2">
+              <article key={item.title.en} className="grid items-center gap-6 lg:grid-cols-2">
                 <div className={`relative aspect-[4/3] overflow-hidden rounded-3xl ${index % 2 === 1 ? "lg:order-2" : ""}`}>
                   <Image src={item.image} alt={item.title[locale]} fill sizes="(min-width: 1024px) 600px, 100vw" className="object-cover" />
                 </div>
@@ -287,7 +287,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
       </section>
 
       <section id="providers" className="relative overflow-hidden py-16">
-        <Image src="/images/qg-providers.jpg" alt={text.providersAlt} fill sizes="1400px" className="object-cover opacity-45" />
+        <Image src="/images/neon/controller.webp" alt={text.providersAlt} fill sizes="1400px" className="object-cover opacity-45" />
         <div className="absolute inset-0 bg-[#07060a]/55" />
         <div className="relative mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <h2 className="font-display text-3xl font-semibold">{text.providersTitle}</h2>
@@ -298,7 +298,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section id="steps" className="scroll-mt-24 bg-[#12080c] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-start gap-8 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
-            <Image src="/images/qg-steps.jpg" alt={text.stepsAlt} fill sizes="(min-width: 1024px) 680px, 100vw" className="object-cover" />
+            <Image src="/images/neon/controller.webp" alt={text.stepsAlt} fill sizes="(min-width: 1024px) 680px, 100vw" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold">{text.stepsTitle}</h2>
@@ -317,7 +317,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section id="mobile" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[220px_1fr]">
         <div className="relative mx-auto aspect-[3/4] w-48 overflow-hidden rounded-[2rem] border border-[#4a2430]">
-          <Image src="/images/qg-phone.jpg" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
+          <Image src="/images/neon/phone.webp" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
         </div>
         <div>
           <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.badge}</p>
@@ -366,7 +366,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section id="responsible" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 pb-4 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/qg-responsible.jpg" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-[#1a0a10]/82" />
           <div className="relative max-w-2xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold">{text.responsibleTitle}</h2>
@@ -393,7 +393,7 @@ export function FastView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/qg-close.jpg" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-center" />
+          <Image src="/images/neon/qg.webp" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-center" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#07060a] via-[#2a0c14]/78 to-[#07060a]/35" />
           <div className="relative flex min-h-[380px] flex-col items-center justify-center px-6 py-14 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

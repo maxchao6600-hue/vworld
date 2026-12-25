@@ -33,7 +33,7 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
       <JsonLd data={breadcrumbJsonLd(locale, crumbs)} />
       <JsonLd data={faqJsonLd(siteFaq.map((item) => ({ question: item.question[locale], answer: item.answer[locale] })))} />
       <header className="relative overflow-hidden rounded-3xl border border-line">
-        <Image src="/images/cat-fast.jpg" alt={locale === "zh" ? "常见问题页上的快速游戏画面" : "Fast-game art used on the questions page"} fill priority sizes="1200px" className="object-cover" />
+        <Image src="/images/neon/dice.webp" alt={locale === "zh" ? "常见问题页上的快速游戏画面" : "Fast-game art used on the questions page"} fill priority sizes="1200px" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/65 to-black/20" />
         <div className="relative flex min-h-[260px] flex-col justify-end p-6 sm:p-10">
           <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />

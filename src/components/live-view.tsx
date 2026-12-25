@@ -174,7 +174,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/lc-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[center_30%]" />
+          <Image src="/images/neon/lc.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/20" />
           <div className="relative flex min-h-[480px] flex-col justify-end p-6 sm:min-h-[560px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -210,7 +210,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section id="baccarat" className="scroll-mt-24 bg-[#0c1016] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/lc-baccarat.jpg" alt={text.baccaratAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/baccarat.webp" alt={text.baccaratAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.baccaratTitle}</h2>
@@ -226,7 +226,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section id="roulette" className="scroll-mt-24 py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="lg:order-2 relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/lc-roulette.jpg" alt={text.rouletteAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/wheel.webp" alt={text.rouletteAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.rouletteTitle}</h2>
@@ -242,7 +242,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section id="blackjack" className="scroll-mt-24 bg-[#0c1016] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/lc-blackjack.jpg" alt={text.blackjackAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/blackjack.webp" alt={text.blackjackAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.blackjackTitle}</h2>
@@ -258,7 +258,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section className="mx-auto grid w-full max-w-[1240px] gap-4 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <article id="sicbo" className="scroll-mt-24 overflow-hidden rounded-3xl bg-[#141922]">
           <div className="relative aspect-[16/10]">
-            <Image src="/images/lc-sicbo.jpg" alt={text.sicboAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/dice.webp" alt={text.sicboAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div className="p-6">
             <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.guide}</p>
@@ -268,7 +268,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
         </article>
         <article id="dragon" className="scroll-mt-24 overflow-hidden rounded-3xl bg-[#141922]">
           <div className="relative aspect-[16/10]">
-            <Image src="/images/lc-dragon.jpg" alt={text.dragonAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/dragon.webp" alt={text.dragonAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div className="p-6">
             <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.guide}</p>
@@ -280,7 +280,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section id="show" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 sm:px-6">
         <div className="relative min-h-[360px] overflow-hidden rounded-3xl">
-          <Image src="/images/lc-show.jpg" alt={text.showAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/dealer.webp" alt={text.showAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent" />
           <div className="relative max-w-xl p-6 sm:p-10">
             <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.guide}</p>
@@ -292,7 +292,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section id="poker" className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <div className="relative min-h-[280px] overflow-hidden rounded-3xl lg:order-2">
-          <Image src="/images/lc-poker.jpg" alt={text.pokerAlt} fill sizes="640px" className="object-cover" />
+          <Image src="/images/neon/chips.webp" alt={text.pokerAlt} fill sizes="640px" className="object-cover" />
         </div>
         <div>
           <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.guide}</p>
@@ -302,7 +302,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
       </section>
 
       <section className="relative overflow-hidden bg-[#0c1016] py-12">
-        <Image src="/images/lc-providers.jpg" alt={text.providersAlt} fill sizes="1400px" className="object-cover opacity-40" />
+        <Image src="/images/neon/controller.webp" alt={text.providersAlt} fill sizes="1400px" className="object-cover opacity-40" />
         <div className="relative mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <h2 className="font-display text-3xl font-semibold">{text.providersTitle}</h2>
           <p className="mt-3 max-w-3xl text-sm leading-7 text-muted">{text.providersLede}</p>
@@ -330,7 +330,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section className="bg-[#10151d] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr]">
           <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-            <Image src="/images/lc-steps.jpg" alt={text.stepsAlt} fill sizes="720px" className="object-cover" />
+            <Image src="/images/neon/chips.webp" alt={text.stepsAlt} fill sizes="720px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold">{text.stepsTitle}</h2>
@@ -349,7 +349,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[220px_1fr]">
         <div className="relative mx-auto aspect-[3/4] w-48 overflow-hidden rounded-[2rem]">
-          <Image src="/images/lc-phone.jpg" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
+          <Image src="/images/neon/phone.webp" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{text.mobileTitle}</h2>
@@ -384,7 +384,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/lc-responsible.jpg" alt={text.responsibleAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.responsibleAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-[#1a140c]/80" />
           <div className="relative max-w-2xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold">{text.responsibleTitle}</h2>
@@ -403,7 +403,7 @@ export function LiveView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/lc-close.jpg" alt={text.closeAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/lc.webp" alt={text.closeAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-black/70" />
           <div className="relative flex min-h-[340px] flex-col items-center justify-center px-6 py-12 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

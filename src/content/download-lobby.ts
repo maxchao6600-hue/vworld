@@ -3,7 +3,7 @@ import { pagePaths } from "@/lib/routes";
 
 export const downloadMethods = [
   {
-    image: "/images/dl-android.jpg",
+    image: "/images/neon/phone.webp",
     title: { en: "Android access", zh: "安卓入口" } satisfies Copy,
     status: { en: "Official application download is not currently available.", zh: "官方应用下载目前不提供。" } satisfies Copy,
     body: {
@@ -12,7 +12,7 @@ export const downloadMethods = [
     } satisfies Copy,
   },
   {
-    image: "/images/dl-ios.jpg",
+    image: "/images/neon/phone.webp",
     title: { en: "iOS access", zh: "苹果入口" } satisfies Copy,
     status: { en: "Official application download is not currently available.", zh: "官方应用下载目前不提供。" } satisfies Copy,
     body: {
@@ -21,7 +21,7 @@ export const downloadMethods = [
     } satisfies Copy,
   },
   {
-    image: "/images/dl-browser.jpg",
+    image: "/images/neon/phone.webp",
     title: { en: "Mobile browser", zh: "手机浏览器" } satisfies Copy,
     status: { en: "This website opens in a phone browser.", zh: "本站可以在手机浏览器中打开。" } satisfies Copy,
     body: {
@@ -221,31 +221,31 @@ export const securityPoints = [
 
 export const downloadFloors = [
   {
-    image: "/images/dl-slots.jpg",
+    image: "/images/neon/reels.webp",
     href: pagePaths.slots,
     title: { en: "Slots", zh: "老虎机" } satisfies Copy,
     body: { en: "Reel games, on their own floor.", zh: "转轮游戏，单独一个分区。" } satisfies Copy,
   },
   {
-    image: "/images/dl-live.jpg",
+    image: "/images/neon/dealer.webp",
     href: pagePaths.live,
     title: { en: "Live casino", zh: "真人娱乐场" } satisfies Copy,
     body: { en: "Dealer tables, explained on the live page.", zh: "荷官桌台，在真人页说明。" } satisfies Copy,
   },
   {
-    image: "/images/dl-sports.jpg",
+    image: "/images/neon/football.webp",
     href: pagePaths.sports,
     title: { en: "Sports", zh: "体育" } satisfies Copy,
     body: { en: "The sportsbook, separate from the casino floors.", zh: "体育博彩，和赌场分区分开。" } satisfies Copy,
   },
   {
-    image: "/images/dl-fishing.jpg",
+    image: "/images/neon/koi.webp",
     href: pagePaths.fishing,
     title: { en: "Fishing", zh: "捕鱼" } satisfies Copy,
     body: { en: "Arcade fish-shooting, not outdoor fishing.", zh: "街机捕鱼，不是户外钓鱼。" } satisfies Copy,
   },
   {
-    image: "/images/dl-fast.jpg",
+    image: "/images/neon/dice.webp",
     href: pagePaths.fastGames,
     title: { en: "Fast games", zh: "快速游戏" } satisfies Copy,
     body: { en: "Quick-round formats, on their own page.", zh: "快速回合，单独一页。" } satisfies Copy,

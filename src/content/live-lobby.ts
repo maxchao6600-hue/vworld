@@ -4,8 +4,8 @@ export const liveCards = [
   {
     id: "baccarat",
     kind: "named",
-    thumb: "/images/lc-thumb-baccarat.jpg",
-    featured: "/images/lc-feat-baccarat.jpg",
+    thumb: "/images/neon/baccarat.webp",
+    featured: "/images/neon/baccarat.webp",
     title: { en: "Baccarat", zh: "百家乐" } satisfies Copy,
     blurb: {
       en: "A dealer-hosted card table. The public site groups it with live games when the product lists it.",
@@ -15,8 +15,8 @@ export const liveCards = [
   {
     id: "roulette",
     kind: "named",
-    thumb: "/images/lc-thumb-roulette.jpg",
-    featured: "/images/lc-feat-roulette.jpg",
+    thumb: "/images/neon/wheel.webp",
+    featured: "/images/neon/wheel.webp",
     title: { en: "Roulette", zh: "轮盘" } satisfies Copy,
     blurb: {
       en: "A wheel table. It is named with the live floor, and it is open only when the product lists it.",
@@ -26,8 +26,8 @@ export const liveCards = [
   {
     id: "blackjack",
     kind: "named",
-    thumb: "/images/lc-thumb-blackjack.jpg",
-    featured: "/images/lc-feat-blackjack.jpg",
+    thumb: "/images/neon/blackjack.webp",
+    featured: "/images/neon/blackjack.webp",
     title: { en: "Blackjack", zh: "二十一点" } satisfies Copy,
     blurb: {
       en: "A card table aiming at 21. Named with the live floor, not confirmed table by table here.",
@@ -37,7 +37,7 @@ export const liveCards = [
   {
     id: "sicbo",
     kind: "guide",
-    thumb: "/images/lc-thumb-sicbo.jpg",
+    thumb: "/images/neon/dice.webp",
     featured: "",
     title: { en: "Sic Bo", zh: "骰宝" } satisfies Copy,
     blurb: {
@@ -48,7 +48,7 @@ export const liveCards = [
   {
     id: "dragon",
     kind: "guide",
-    thumb: "/images/lc-thumb-dragon.jpg",
+    thumb: "/images/neon/dragon.webp",
     featured: "",
     title: { en: "Dragon Tiger", zh: "龙虎" } satisfies Copy,
     blurb: {
@@ -59,7 +59,7 @@ export const liveCards = [
   {
     id: "show",
     kind: "guide",
-    thumb: "/images/lc-thumb-show.jpg",
+    thumb: "/images/neon/dealer.webp",
     featured: "",
     title: { en: "Game shows", zh: "游戏秀" } satisfies Copy,
     blurb: {

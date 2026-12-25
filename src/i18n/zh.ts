@@ -64,7 +64,7 @@ export const zh: Dictionary = {
   home: {
     kicker: "线上娱乐城 · 马来西亚",
     title: "VWORLD 马来西亚线上娱乐城",
-    lede: "给马来西亚读者看的分区说明：老虎机、真人百家乐、体育博彩、捕鱼和快速游戏。本站不接受投注，也不说每个人在马来西亚都可以合法参与。",
+    lede: "从老虎机、真人桌台到体育盘口，按类别了解玩法、赔率与限额。",
     heroAlt: "暗色娱乐场大厅，金色灯光、轮盘和转轮",
     playCta: "进入大厅",
     categoriesTitle: "选择分区",

@@ -14,7 +14,7 @@ export const fishScenes = [
   {
     id: "reef",
     theme: "classic" as const,
-    image: "/images/fg-feat-reef.jpg",
+    image: "/images/neon/reef.webp",
     href: "#cannon",
     title: { en: "Reef beam", zh: "礁石光束" } satisfies Copy,
     blurb: { en: "A cannon-and-reef scene. Not a released title.", zh: "炮台与礁石的示意。不是已上线的游戏名。" } satisfies Copy,
@@ -22,7 +22,7 @@ export const fishScenes = [
   {
     id: "glow",
     theme: "ocean" as const,
-    image: "/images/fg-feat-glow.jpg",
+    image: "/images/neon/glow.webp",
     href: "#world",
     title: { en: "Glow ring", zh: "光环" } satisfies Copy,
     blurb: { en: "An ocean-creature scene. Not a released title.", zh: "海底生物示意。不是已上线的游戏名。" } satisfies Copy,
@@ -30,7 +30,7 @@ export const fishScenes = [
   {
     id: "ship",
     theme: "ocean" as const,
-    image: "/images/fg-feat-ship.jpg",
+    image: "/images/neon/ship.webp",
     href: "#world",
     title: { en: "Sunken gate", zh: "沉船门" } satisfies Copy,
     blurb: { en: "A ruins scene. Not a released title.", zh: "遗迹示意。不是已上线的游戏名。" } satisfies Copy,
@@ -38,7 +38,7 @@ export const fishScenes = [
   {
     id: "coins",
     theme: "classic" as const,
-    image: "/images/fg-feat-coins.jpg",
+    image: "/images/neon/ingots.webp",
     href: "#features",
     title: { en: "Coin wake", zh: "金币尾迹" } satisfies Copy,
     blurb: { en: "A treasure-effect scene. No prize is shown.", zh: "宝藏效果示意。没有标出奖金。" } satisfies Copy,
@@ -46,7 +46,7 @@ export const fishScenes = [
   {
     id: "crab",
     theme: "boss" as const,
-    image: "/images/fg-feat-crab.jpg",
+    image: "/images/neon/crab.webp",
     href: "#boss",
     title: { en: "Shell guardian", zh: "甲壳守卫" } satisfies Copy,
     blurb: { en: "A large-target scene. Not a confirmed boss mode.", zh: "大型目标示意。不是已确认的首领模式。" } satisfies Copy,
@@ -54,7 +54,7 @@ export const fishScenes = [
   {
     id: "beam",
     theme: "weapon" as const,
-    image: "/images/fg-feat-beam.jpg",
+    image: "/images/neon/cannon.webp",
     href: "#cannon",
     title: { en: "Cross beams", zh: "交叉光束" } satisfies Copy,
     blurb: { en: "A weapon scene. No power level is stated.", zh: "武器示意。没有写威力等级。" } satisfies Copy,
@@ -63,22 +63,22 @@ export const fishScenes = [
 
 export const fishCreatures = [
   {
-    image: "/images/fg-small.jpg",
+    image: "/images/neon/reef.webp",
     title: { en: "Small targets", zh: "小型目标" } satisfies Copy,
     body: { en: "Many fish-shooting games fill the screen with small targets. What each one returns is on that game’s paytable.", zh: "很多街机捕鱼会让屏幕上布满小型目标。每个目标回报多少，写在那款游戏的赔付表上。" } satisfies Copy,
   },
   {
-    image: "/images/fg-tropical.jpg",
+    image: "/images/neon/koi.webp",
     title: { en: "Brighter targets", zh: "更显眼的目标" } satisfies Copy,
     body: { en: "Some targets are drawn larger or brighter so they stand out. Brightness is not a promise of a prize.", zh: "有些目标画得更大或更亮，方便辨认。更亮并不等于一定有奖。" } satisfies Copy,
   },
   {
-    image: "/images/fg-rare.jpg",
+    image: "/images/neon/glow.webp",
     title: { en: "Rare-looking targets", zh: "看起来稀有的目标" } satisfies Copy,
     body: { en: "A glowing creature is a common art choice. This page does not assign it a value.", zh: "发光的生物是常见的画法。这一页不给它标价值。" } satisfies Copy,
   },
   {
-    image: "/images/fg-large.jpg",
+    image: "/images/neon/shark.webp",
     title: { en: "Large creatures", zh: "大型生物" } satisfies Copy,
     body: { en: "Larger creatures take more of the screen. Any extra rule for them belongs to the game you open.", zh: "更大的生物占更多画面。额外规则属于你打开的那一款。" } satisfies Copy,
   },

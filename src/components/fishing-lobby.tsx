@@ -6,10 +6,10 @@ import { fishScenes, fishThemes, type FishTheme } from "@/content/fishing-lobby"
 import type { Locale } from "@/i18n/locales";
 
 const categoryArt: { id: FishTheme; image: string; href: string }[] = [
-  { id: "classic", image: "/images/fg-cat-classic.jpg", href: "#cannon" },
-  { id: "ocean", image: "/images/fg-cat-ocean.jpg", href: "#world" },
-  { id: "boss", image: "/images/fg-cat-boss.jpg", href: "#boss" },
-  { id: "weapon", image: "/images/fg-cat-weapon.jpg", href: "#cannon" },
+  { id: "classic", image: "/images/neon/koi.webp", href: "#cannon" },
+  { id: "ocean", image: "/images/neon/reef.webp", href: "#world" },
+  { id: "boss", image: "/images/neon/octopus.webp", href: "#boss" },
+  { id: "weapon", image: "/images/neon/cannon.webp", href: "#cannon" },
 ];
 
 export function FishingLobby({

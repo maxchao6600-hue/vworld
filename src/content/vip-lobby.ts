@@ -3,7 +3,7 @@ import { pagePaths } from "@/lib/routes";
 
 export const vipTiers = [
   {
-    image: "/images/vp-gold.jpg",
+    image: "/images/neon/ingots.webp",
     title: { en: "Gold, as a picture", zh: "金色，作为一幅图" } satisfies Copy,
     body: {
       en: "A warm metal edge is a common way to draw a first card. It is not a VWORLD tier, and it has no requirement attached.",
@@ -11,7 +11,7 @@ export const vipTiers = [
     } satisfies Copy,
   },
   {
-    image: "/images/vp-platinum.jpg",
+    image: "/images/neon/vip.webp",
     title: { en: "Platinum, as a picture", zh: "铂色，作为一幅图" } satisfies Copy,
     body: {
       en: "A cooler edge suggests another step. This website has not published a platinum name, a threshold, or a rate.",
@@ -19,7 +19,7 @@ export const vipTiers = [
     } satisfies Copy,
   },
   {
-    image: "/images/vp-diamond.jpg",
+    image: "/images/neon/gems.webp",
     title: { en: "Diamond, as a picture", zh: "钻石，作为一幅图" } satisfies Copy,
     body: {
       en: "A bright edge is only a design. No diamond benefit, cashback, or withdrawal rule is stated here.",
@@ -27,7 +27,7 @@ export const vipTiers = [
     } satisfies Copy,
   },
   {
-    image: "/images/vp-elite.jpg",
+    image: "/images/neon/crown.webp",
     title: { en: "Elite, as a picture", zh: "精英，作为一幅图" } satisfies Copy,
     body: {
       en: "A darker card is the last study in the row. “Elite” is not confirmed as a VWORLD level.",
@@ -111,7 +111,7 @@ export const vipBenefits = [
 
 export const vipFloors = [
   {
-    image: "/images/vp-slots.jpg",
+    image: "/images/neon/reels.webp",
     href: pagePaths.slots,
     title: { en: "Slots", zh: "老虎机" } satisfies Copy,
     body: {
@@ -120,7 +120,7 @@ export const vipFloors = [
     } satisfies Copy,
   },
   {
-    image: "/images/vp-live.jpg",
+    image: "/images/neon/dealer.webp",
     href: pagePaths.live,
     title: { en: "Live casino", zh: "真人娱乐场" } satisfies Copy,
     body: {
@@ -129,7 +129,7 @@ export const vipFloors = [
     } satisfies Copy,
   },
   {
-    image: "/images/vp-sports.jpg",
+    image: "/images/neon/football.webp",
     href: pagePaths.sports,
     title: { en: "Sports", zh: "体育" } satisfies Copy,
     body: {

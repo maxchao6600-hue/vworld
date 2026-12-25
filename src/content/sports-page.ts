@@ -9,21 +9,21 @@ export const sportsMeta = {
 };
 
 export const sportsCategories = [
-  { id: "football", image: "/images/sb-football.jpg", title: { en: "Football", zh: "足球" } satisfies Copy, markets: { en: "Winner · Handicap · Total", zh: "赛果 · 让分 · 大小" } satisfies Copy },
-  { id: "basketball", image: "/images/sb-basketball.jpg", title: { en: "Basketball", zh: "篮球" } satisfies Copy, markets: { en: "Winner · Spread · Total", zh: "胜负 · 让分 · 总分" } satisfies Copy },
-  { id: "tennis", image: "/images/sb-tennis.jpg", title: { en: "Tennis", zh: "网球" } satisfies Copy, markets: { en: "Match · Set · Games", zh: "比赛 · 盘 · 局" } satisfies Copy },
-  { id: "badminton", image: "/images/sb-badminton.jpg", title: { en: "Badminton", zh: "羽毛球" } satisfies Copy, markets: { en: "Match · Game", zh: "比赛 · 局" } satisfies Copy },
-  { id: "volleyball", image: "/images/sb-volleyball.jpg", title: { en: "Volleyball", zh: "排球" } satisfies Copy, markets: { en: "Match · Set", zh: "比赛 · 局" } satisfies Copy },
-  { id: "table-tennis", image: "/images/sb-tabletennis.jpg", title: { en: "Table tennis", zh: "乒乓球" } satisfies Copy, markets: { en: "Match · Game", zh: "比赛 · 局" } satisfies Copy },
-  { id: "baseball", image: "/images/sb-baseball.jpg", title: { en: "Baseball", zh: "棒球" } satisfies Copy, markets: { en: "Winner · Run line · Total", zh: "胜负 · 让分 · 大小" } satisfies Copy },
-  { id: "rugby", image: "/images/sb-rugby.jpg", title: { en: "Rugby", zh: "橄榄球" } satisfies Copy, markets: { en: "Winner · Handicap", zh: "赛果 · 让分" } satisfies Copy },
-  { id: "esports", image: "/images/sb-esports.jpg", title: { en: "Esports", zh: "电子竞技" } satisfies Copy, markets: { en: "Match · Map", zh: "比赛 · 地图" } satisfies Copy },
+  { id: "football", image: "/images/neon/football.webp", title: { en: "Football", zh: "足球" } satisfies Copy, markets: { en: "Winner · Handicap · Total", zh: "赛果 · 让分 · 大小" } satisfies Copy },
+  { id: "basketball", image: "/images/neon/basketball.webp", title: { en: "Basketball", zh: "篮球" } satisfies Copy, markets: { en: "Winner · Spread · Total", zh: "胜负 · 让分 · 总分" } satisfies Copy },
+  { id: "tennis", image: "/images/neon/tennis.webp", title: { en: "Tennis", zh: "网球" } satisfies Copy, markets: { en: "Match · Set · Games", zh: "比赛 · 盘 · 局" } satisfies Copy },
+  { id: "badminton", image: "/images/neon/badminton.webp", title: { en: "Badminton", zh: "羽毛球" } satisfies Copy, markets: { en: "Match · Game", zh: "比赛 · 局" } satisfies Copy },
+  { id: "volleyball", image: "/images/neon/volleyball.webp", title: { en: "Volleyball", zh: "排球" } satisfies Copy, markets: { en: "Match · Set", zh: "比赛 · 局" } satisfies Copy },
+  { id: "table-tennis", image: "/images/neon/tabletennis.webp", title: { en: "Table tennis", zh: "乒乓球" } satisfies Copy, markets: { en: "Match · Game", zh: "比赛 · 局" } satisfies Copy },
+  { id: "baseball", image: "/images/neon/baseball.webp", title: { en: "Baseball", zh: "棒球" } satisfies Copy, markets: { en: "Winner · Run line · Total", zh: "胜负 · 让分 · 大小" } satisfies Copy },
+  { id: "rugby", image: "/images/neon/rugby.webp", title: { en: "Rugby", zh: "橄榄球" } satisfies Copy, markets: { en: "Winner · Handicap", zh: "赛果 · 让分" } satisfies Copy },
+  { id: "esports", image: "/images/neon/controller.webp", title: { en: "Esports", zh: "电子竞技" } satisfies Copy, markets: { en: "Match · Map", zh: "比赛 · 地图" } satisfies Copy },
 ] as const;
 
 export const featuredSports = [
   {
     id: "football",
-    image: "/images/sb-feat-football.jpg",
+    image: "/images/neon/football.webp",
     title: { en: "Football", zh: "足球" } satisfies Copy,
     body: {
       en: "Match result, margin, and total markets, when the product lists a fixture.",
@@ -32,7 +32,7 @@ export const featuredSports = [
   },
   {
     id: "basketball",
-    image: "/images/sb-feat-basketball.jpg",
+    image: "/images/neon/basketball.webp",
     title: { en: "Basketball", zh: "篮球" } satisfies Copy,
     body: {
       en: "Point spreads and totals follow the rule written on that market.",
@@ -41,7 +41,7 @@ export const featuredSports = [
   },
   {
     id: "tennis",
-    image: "/images/sb-feat-tennis.jpg",
+    image: "/images/neon/tennis.webp",
     title: { en: "Tennis", zh: "网球" } satisfies Copy,
     body: {
       en: "Match and set markets, settled the way the product describes.",
@@ -50,7 +50,7 @@ export const featuredSports = [
   },
   {
     id: "badminton",
-    image: "/images/sb-feat-badminton.jpg",
+    image: "/images/neon/badminton.webp",
     title: { en: "Badminton", zh: "羽毛球" } satisfies Copy,
     body: {
       en: "Game and match markets, only while the product is offering them.",
@@ -61,7 +61,7 @@ export const featuredSports = [
 
 export const sportsMarkets = [
   {
-    image: "/images/sp-m-winner.jpg",
+    image: "/images/neon/trophy.webp",
     title: { en: "Match winner", zh: "赛果" } satisfies Copy,
     body: {
       en: "The side that wins the match, or the draw where that selection exists. The price is read in the product.",
@@ -69,7 +69,7 @@ export const sportsMarkets = [
     } satisfies Copy,
   },
   {
-    image: "/images/sp-m-line.jpg",
+    image: "/images/neon/whistle.webp",
     title: { en: "Handicap", zh: "让分" } satisfies Copy,
     body: {
       en: "One side starts with a virtual lead or deficit. Settlement follows the rule on that market.",
@@ -77,7 +77,7 @@ export const sportsMarkets = [
     } satisfies Copy,
   },
   {
-    image: "/images/sp-m-total.jpg",
+    image: "/images/neon/basketball.webp",
     title: { en: "Over / under", zh: "大 / 小" } satisfies Copy,
     body: {
       en: "A total, such as goals or points, is set in the product. You choose over or under that number. The number is not printed here.",
@@ -85,7 +85,7 @@ export const sportsMarkets = [
     } satisfies Copy,
   },
   {
-    image: "/images/sp-m-both.jpg",
+    image: "/images/neon/football.webp",
     title: { en: "Both teams to score", zh: "双方都进球" } satisfies Copy,
     body: {
       en: "Whether each team scores at least once. It appears only when the product lists it.",
@@ -93,7 +93,7 @@ export const sportsMarkets = [
     } satisfies Copy,
   },
   {
-    image: "/images/sp-m-trophy.jpg",
+    image: "/images/neon/trophy.webp",
     title: { en: "Outright winner", zh: "冠军" } satisfies Copy,
     body: {
       en: "A winner of a competition, rather than the result of one match. Settlement rules stay in the product.",
@@ -101,7 +101,7 @@ export const sportsMarkets = [
     } satisfies Copy,
   },
   {
-    image: "/images/sp-m-tour.jpg",
+    image: "/images/neon/trophy.webp",
     title: { en: "Tournament markets", zh: "赛事盘口" } satisfies Copy,
     body: {
       en: "Markets tied to a competition as a whole. The competition name is shown in the product, not on this page.",

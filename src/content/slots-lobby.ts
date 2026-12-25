@@ -12,18 +12,18 @@ export const slotThemes: { id: SlotTheme | "all"; label: Copy }[] = [
 ];
 
 export const slotPreviews = [
-  { id: "pearl", image: "/images/slot-pearl.jpg", theme: "adventure", featured: false, title: { en: "Pearl tide", zh: "珠潮" }, blurb: { en: "An underwater reel study.", zh: "水下转轮示意。" } },
-  { id: "neon", image: "/images/slot-neon.jpg", theme: "video", featured: false, title: { en: "Neon mile", zh: "霓虹里程" }, blurb: { en: "A night-city reel study.", zh: "夜城转轮示意。" } },
-  { id: "desert", image: "/images/slot-desert.jpg", theme: "adventure", featured: false, title: { en: "Dune gate", zh: "沙门" }, blurb: { en: "A desert reel study.", zh: "沙漠转轮示意。" } },
-  { id: "classic", image: "/images/slot-classic.jpg", theme: "classic", featured: false, title: { en: "Three fruits", zh: "三果" }, blurb: { en: "A classic three-reel study.", zh: "经典三轮示意。" } },
-  { id: "wolf", image: "/images/slot-wolf.jpg", theme: "fantasy", featured: false, title: { en: "Moon wolf", zh: "月狼" }, blurb: { en: "A night-animal reel study.", zh: "夜行动物转轮示意。" } },
-  { id: "candy", image: "/images/slot-candy.jpg", theme: "video", featured: false, title: { en: "Sugar vault", zh: "糖库" }, blurb: { en: "A bright video-slot study.", zh: "明亮视频老虎机示意。" } },
-  { id: "orbit", image: "/images/slot-orbit.jpg", theme: "video", featured: false, title: { en: "Quiet orbit", zh: "静轨" }, blurb: { en: "A space reel study.", zh: "太空转轮示意。" } },
-  { id: "jade", image: "/images/slot-jade.jpg", theme: "mythology", featured: false, title: { en: "Jade gate", zh: "玉门" }, blurb: { en: "A temple reel study.", zh: "庙宇转轮示意。" } },
-  { id: "dragon", image: "/images/slot-dragon.jpg", theme: "fantasy", featured: true, title: { en: "Dragon reels", zh: "龙纹转轮" }, blurb: { en: "A larger fantasy reel study.", zh: "更大的奇幻转轮示意。" } },
-  { id: "phoenix", image: "/images/slot-phoenix.jpg", theme: "fantasy", featured: true, title: { en: "Red phoenix", zh: "赤凤" }, blurb: { en: "A fire-bird reel study.", zh: "火鸟转轮示意。" } },
-  { id: "egypt", image: "/images/slot-egypt.jpg", theme: "mythology", featured: true, title: { en: "River eye", zh: "河之眼" }, blurb: { en: "A mythology reel study.", zh: "神话转轮示意。" } },
-  { id: "vault", image: "/images/slot-vault.jpg", theme: "mythology", featured: true, title: { en: "Open vault", zh: "开库" }, blurb: { en: "A vault reel study. No prize figure.", zh: "金库转轮示意。没有奖金额。" } },
+  { id: "pearl", image: "/images/neon/pearl.webp", theme: "adventure", featured: false, title: { en: "Pearl tide", zh: "珠潮" }, blurb: { en: "An underwater reel study.", zh: "水下转轮示意。" } },
+  { id: "neon", image: "/images/neon/orb.webp", theme: "video", featured: false, title: { en: "Neon mile", zh: "霓虹里程" }, blurb: { en: "A night-city reel study.", zh: "夜城转轮示意。" } },
+  { id: "desert", image: "/images/neon/desert.webp", theme: "adventure", featured: false, title: { en: "Dune gate", zh: "沙门" }, blurb: { en: "A desert reel study.", zh: "沙漠转轮示意。" } },
+  { id: "classic", image: "/images/neon/reels.webp", theme: "classic", featured: false, title: { en: "Three fruits", zh: "三果" }, blurb: { en: "A classic three-reel study.", zh: "经典三轮示意。" } },
+  { id: "wolf", image: "/images/neon/wolf.webp", theme: "fantasy", featured: false, title: { en: "Moon wolf", zh: "月狼" }, blurb: { en: "A night-animal reel study.", zh: "夜行动物转轮示意。" } },
+  { id: "candy", image: "/images/neon/candy.webp", theme: "video", featured: false, title: { en: "Sugar vault", zh: "糖库" }, blurb: { en: "A bright video-slot study.", zh: "明亮视频老虎机示意。" } },
+  { id: "orbit", image: "/images/neon/orbit.webp", theme: "video", featured: false, title: { en: "Quiet orbit", zh: "静轨" }, blurb: { en: "A space reel study.", zh: "太空转轮示意。" } },
+  { id: "jade", image: "/images/neon/tiles.webp", theme: "mythology", featured: false, title: { en: "Jade gate", zh: "玉门" }, blurb: { en: "A temple reel study.", zh: "庙宇转轮示意。" } },
+  { id: "dragon", image: "/images/neon/dragon.webp", theme: "fantasy", featured: true, title: { en: "Dragon reels", zh: "龙纹转轮" }, blurb: { en: "A larger fantasy reel study.", zh: "更大的奇幻转轮示意。" } },
+  { id: "phoenix", image: "/images/neon/phoenix.webp", theme: "fantasy", featured: true, title: { en: "Red phoenix", zh: "赤凤" }, blurb: { en: "A fire-bird reel study.", zh: "火鸟转轮示意。" } },
+  { id: "egypt", image: "/images/neon/egypt.webp", theme: "mythology", featured: true, title: { en: "River eye", zh: "河之眼" }, blurb: { en: "A mythology reel study.", zh: "神话转轮示意。" } },
+  { id: "vault", image: "/images/neon/vault.webp", theme: "mythology", featured: true, title: { en: "Open vault", zh: "开库" }, blurb: { en: "A vault reel study. No prize figure.", zh: "金库转轮示意。没有奖金额。" } },
 ] as const;
 
 export const slotMechanics = [

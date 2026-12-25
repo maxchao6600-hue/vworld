@@ -131,7 +131,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/fg-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[center_40%]" />
+          <Image src="/images/neon/fg.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#031018] via-[#031018]/80 to-transparent" />
           <div className="relative flex min-h-[480px] flex-col justify-end p-6 sm:min-h-[560px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -165,7 +165,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
       <section id="world" className="scroll-mt-24 bg-[#071018] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/fg-world.jpg" alt={text.worldAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/ship.webp" alt={text.worldAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.worldTitle}</h2>
@@ -179,7 +179,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{text.creaturesLede}</p>
         <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
           {fishCreatures.map((item) => (
-            <article key={item.image} className="overflow-hidden rounded-2xl bg-[#0c1822]">
+            <article key={item.title.en} className="overflow-hidden rounded-2xl bg-[#0c1822]">
               <div className="relative aspect-square">
                 <Image src={item.image} alt={item.title[locale]} fill sizes="280px" className="object-cover" />
               </div>
@@ -195,7 +195,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
       <section id="cannon" className="scroll-mt-24 bg-[#071018] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="relative min-h-[300px] overflow-hidden rounded-3xl lg:order-2">
-            <Image src="/images/fg-cannon.jpg" alt={text.cannonAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/cannon.webp" alt={text.cannonAlt} fill sizes="640px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.cannonTitle}</h2>
@@ -206,7 +206,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
 
       <section id="boss" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="relative min-h-[380px] overflow-hidden rounded-3xl">
-          <Image src="/images/fg-boss.jpg" alt={text.bossAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/octopus.webp" alt={text.bossAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#031018] via-[#031018]/75 to-transparent" />
           <div className="relative max-w-xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.bossTitle}</h2>
@@ -231,7 +231,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
       </section>
 
       <section className="relative overflow-hidden py-12">
-        <Image src="/images/fg-providers.jpg" alt={text.providersAlt} fill sizes="1400px" className="object-cover opacity-50" />
+        <Image src="/images/neon/controller.webp" alt={text.providersAlt} fill sizes="1400px" className="object-cover opacity-50" />
         <div className="relative mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <h2 className="font-display text-3xl font-semibold">{text.providersTitle}</h2>
           <p className="mt-3 max-w-3xl text-sm leading-7 text-white/85">{text.providersLede}</p>
@@ -241,7 +241,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
       <section className="bg-[#071018] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-[1.05fr_0.95fr]">
           <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
-            <Image src="/images/fg-steps.jpg" alt={text.stepsAlt} fill sizes="680px" className="object-cover" />
+            <Image src="/images/neon/cannon.webp" alt={text.stepsAlt} fill sizes="680px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold">{text.stepsTitle}</h2>
@@ -260,7 +260,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
 
       <section className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[220px_1fr]">
         <div className="relative mx-auto aspect-[3/4] w-48 overflow-hidden rounded-[2rem]">
-          <Image src="/images/fg-phone.jpg" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
+          <Image src="/images/neon/phone.webp" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{text.mobileTitle}</h2>
@@ -276,7 +276,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
             <p className="mt-3 text-sm leading-7 text-muted">{text.experienceLede}</p>
           </div>
           <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-            <Image src="/images/fg-experience.jpg" alt={text.experienceAlt} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/reef.webp" alt={text.experienceAlt} fill sizes="640px" className="object-cover" />
           </div>
         </div>
       </section>
@@ -305,7 +305,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-4 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/fg-responsible.jpg" alt={text.responsibleAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.responsibleAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-[#071018]/80" />
           <div className="relative max-w-2xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold">{text.responsibleTitle}</h2>
@@ -324,7 +324,7 @@ export function FishingView({ locale, dict }: { locale: Locale; dict: Dictionary
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/fg-close.jpg" alt={text.closeAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/fg.webp" alt={text.closeAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-[#031018]/72" />
           <div className="relative flex min-h-[340px] flex-col items-center justify-center px-6 py-12 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

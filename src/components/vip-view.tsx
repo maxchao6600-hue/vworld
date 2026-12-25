@@ -156,7 +156,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/vp-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[78%_center]" />
+          <Image src="/images/neon/vp.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#070605] from-20% via-[#070605]/80 via-48% to-transparent" />
           <div className="relative flex min-h-[500px] flex-col justify-end p-6 sm:min-h-[580px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -173,7 +173,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
 
       <section id="experience" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <div className="relative min-h-[340px] overflow-hidden rounded-3xl lg:order-2">
-          <Image src="/images/vp-intro.jpg" alt={text.introAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+          <Image src="/images/neon/crown.webp" alt={text.introAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.introTitle}</h2>
@@ -184,7 +184,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
       <section id="journey" className="scroll-mt-24 bg-[#0c0a08] py-12">
         <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <div className="relative mb-6 min-h-[220px] overflow-hidden rounded-3xl">
-            <Image src="/images/vp-journey.jpg" alt={text.journeyAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+            <Image src="/images/neon/vip.webp" alt={text.journeyAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           </div>
           <h2 className="font-display text-3xl font-semibold">{text.journeyTitle}</h2>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{text.journeyLede}</p>
@@ -205,7 +205,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
         <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">{text.tiersLede}</p>
         <div className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
           {vipTiers.map((tier) => (
-            <article key={tier.image} className="overflow-hidden rounded-3xl bg-[#120f0c]">
+            <article key={tier.title.en} className="overflow-hidden rounded-3xl bg-[#120f0c]">
               <div className="relative aspect-[3/4]">
                 <Image src={tier.image} alt={tier.title[locale]} fill sizes="(min-width: 1024px) 280px, 50vw" className="object-cover" />
               </div>
@@ -238,7 +238,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
 
       <section id="loyalty" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-          <Image src="/images/vp-rewards.jpg" alt={text.loyaltyAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+          <Image src="/images/neon/chest.webp" alt={text.loyaltyAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.loyaltyTitle}</h2>
@@ -280,7 +280,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
       <section id="support" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="grid items-start gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/vp-support.jpg" alt={text.supportAlt} fill sizes="(min-width: 1024px) 520px, 100vw" className="object-cover" />
+            <Image src="/images/neon/shield.webp" alt={text.supportAlt} fill sizes="(min-width: 1024px) 520px, 100vw" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold">{text.supportTitle}</h2>
@@ -302,7 +302,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="lg:order-2">
             <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-              <Image src="/images/vp-promo.jpg" alt={text.promoAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+              <Image src="/images/neon/gift.webp" alt={text.promoAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
             </div>
           </div>
           <div>
@@ -315,7 +315,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
 
       <section id="mobile" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[220px_1fr]">
         <div className="relative mx-auto aspect-[3/4] w-48 overflow-hidden rounded-[2rem] border border-[#4a3d28]">
-          <Image src="/images/vp-phone.jpg" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
+          <Image src="/images/neon/phone.webp" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
         </div>
         <div>
           <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.concept}</p>
@@ -328,7 +328,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
       <section id="guide" className="scroll-mt-24 bg-[#0c0a08] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-start gap-8 px-4 sm:px-6 lg:grid-cols-[0.85fr_1.15fr]">
           <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
-            <Image src="/images/vp-steps.jpg" alt={text.guideAlt} fill sizes="(min-width: 1024px) 480px, 100vw" className="object-cover" />
+            <Image src="/images/neon/trophy.webp" alt={text.guideAlt} fill sizes="(min-width: 1024px) 480px, 100vw" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold">{text.guideTitle}</h2>
@@ -363,7 +363,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
 
       <section id="responsible" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 pb-4 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/vp-responsible.jpg" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-[#0c0a08]/86" />
           <div className="relative grid gap-6 p-6 sm:p-10 lg:grid-cols-[auto_1fr]">
             <p className="flex h-16 w-16 items-center justify-center rounded-full border border-brass font-display text-lg font-semibold text-brass">{text.age}</p>
@@ -393,7 +393,7 @@ export function VipView({ locale, dict }: { locale: Locale; dict: Dictionary }) 
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/vp-close.jpg" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/vp.webp" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#070605] via-[#1a1408]/78 to-[#070605]/35" />
           <div className="relative flex min-h-[400px] flex-col items-center justify-center px-6 py-14 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

@@ -6,10 +6,10 @@ import { fastScenes, fastThemes, type FastTheme } from "@/content/fast-lobby";
 import type { Locale } from "@/i18n/locales";
 
 const categoryArt: { id: FastTheme; image: string }[] = [
-  { id: "dice", image: "/images/qg-cat-dice.jpg" },
-  { id: "cards", image: "/images/qg-cat-cards.jpg" },
-  { id: "wheel", image: "/images/qg-cat-wheel.jpg" },
-  { id: "numbers", image: "/images/qg-cat-numbers.jpg" },
+  { id: "dice", image: "/images/neon/dice.webp" },
+  { id: "cards", image: "/images/neon/blackjack.webp" },
+  { id: "wheel", image: "/images/neon/wheel.webp" },
+  { id: "numbers", image: "/images/neon/lottery.webp" },
 ];
 
 export function FastLobby({

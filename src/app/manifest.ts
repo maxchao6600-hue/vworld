@@ -9,6 +9,7 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "browser",
     background_color: "#07090d",
     theme_color: "#07090d",
+    icons: [{ src: "/images/brand-icon.png", sizes: "96x96", type: "image/png" }],
     lang: "en",
   };
 }

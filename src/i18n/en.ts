@@ -65,7 +65,7 @@ export const en: Dictionary = {
   home: {
     kicker: "Online casino · Malaysia",
     title: "VWORLD online casino for Malaysia",
-    lede: "Slots, live dealer games, sports betting, fishing games and fast games, explained for readers in Malaysia. This website does not take a stake, and it does not say that play is lawful for every person in Malaysia.",
+    lede: "Explore slots, live tables and sports markets. Compare the rules, odds and limits for each game.",
     heroAlt: "Dark casino floor with gold light, a roulette wheel, and slot reels",
     playCta: "Enter the lobby",
     categoriesTitle: "Choose a floor",

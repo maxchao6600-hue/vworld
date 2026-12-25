@@ -198,7 +198,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/pr-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[center_40%]" />
+          <Image src="/images/neon/pr.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#070605] via-[#070605]/82 to-transparent" />
           <div className="relative flex min-h-[480px] flex-col justify-end p-6 sm:min-h-[560px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -230,7 +230,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section id="featured" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 pb-12 sm:px-6">
         <div className="relative min-h-[420px] overflow-hidden rounded-3xl">
-          <Image src="/images/pr-featured.jpg" alt={text.featuredAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/chest.webp" alt={text.featuredAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#070605] via-[#070605]/80 to-transparent" />
           <div className="relative flex min-h-[420px] max-w-xl flex-col justify-end p-6 sm:p-10">
             <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.editorial}</p>
@@ -245,7 +245,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
           <div className="lg:order-2">
             <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-              <Image src="/images/pr-welcome.jpg" alt={text.welcomeAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+              <Image src="/images/neon/chest.webp" alt={text.welcomeAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
             </div>
           </div>
           <div>
@@ -260,7 +260,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
       <section id="slots" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="overflow-hidden rounded-3xl bg-[#1a160f]">
           <div className="relative aspect-video">
-            <Image src="/images/pr-slots.jpg" alt={text.slotsAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+            <Image src="/images/neon/dragon.webp" alt={text.slotsAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           </div>
           <div className="p-6 sm:p-8">
             <h2 className="font-display text-3xl font-semibold">{text.slotsTitle}</h2>
@@ -278,14 +278,14 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
             <Link href={localePath(locale, pagePaths.live)} className="mt-5 inline-flex rounded-full border border-brass px-5 py-2.5 text-sm font-semibold text-brass">{text.liveCta}</Link>
           </div>
           <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-            <Image src="/images/pr-live.jpg" alt={text.liveAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+            <Image src="/images/neon/baccarat.webp" alt={text.liveAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
           </div>
         </div>
       </section>
 
       <section id="sports" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="relative min-h-[380px] overflow-hidden rounded-3xl">
-          <Image src="/images/pr-sports.jpg" alt={text.sportsAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/trophy.webp" alt={text.sportsAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#070605] via-[#070605]/55 to-transparent" />
           <div className="relative flex min-h-[380px] max-w-xl flex-col justify-end p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.sportsTitle}</h2>
@@ -301,7 +301,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
           <div className="mt-5 grid gap-4 lg:grid-cols-2">
             <article className="overflow-hidden rounded-3xl bg-[#1a160f]">
               <div className="relative aspect-[4/3]">
-                <Image src="/images/pr-fishing.jpg" alt={text.fishingAlt} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
+                <Image src="/images/neon/shark.webp" alt={text.fishingAlt} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
               </div>
               <div className="p-5">
                 <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.badge}</p>
@@ -312,7 +312,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
             </article>
             <article className="overflow-hidden rounded-3xl bg-[#1a160f]">
               <div className="relative aspect-[4/3]">
-                <Image src="/images/pr-fast.jpg" alt={text.fastAlt} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
+                <Image src="/images/neon/green-dice.webp" alt={text.fastAlt} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
               </div>
               <div className="p-5">
                 <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.badge}</p>
@@ -327,7 +327,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section id="vip" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl border border-[#3d3424]">
-          <Image src="/images/pr-vip.jpg" alt={text.vipAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover opacity-60" />
+          <Image src="/images/neon/crown.webp" alt={text.vipAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover opacity-60" />
           <div className="absolute inset-0 bg-[#070605]/62" />
           <div className="relative max-w-2xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold sm:text-4xl">{text.vipTitle}</h2>
@@ -343,7 +343,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
       <section id="season" className="scroll-mt-24 bg-[#100e09] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl">
-            <Image src="/images/pr-season.jpg" alt={text.seasonAlt} fill sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
+            <Image src="/images/neon/ingots.webp" alt={text.seasonAlt} fill sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
           </div>
           <div>
             <p className="text-[10px] font-semibold tracking-[0.14em] text-brass uppercase">{text.concept}</p>
@@ -356,7 +356,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section id="steps" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-start gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[0.8fr_1.2fr]">
         <div className="relative min-h-[280px] overflow-hidden rounded-3xl lg:sticky lg:top-24">
-          <Image src="/images/pr-steps.jpg" alt={text.stepsAlt} fill sizes="(min-width: 1024px) 480px, 100vw" className="object-cover" />
+          <Image src="/images/neon/ingots.webp" alt={text.stepsAlt} fill sizes="(min-width: 1024px) 480px, 100vw" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{text.stepsTitle}</h2>
@@ -377,7 +377,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
       <section id="terms" className="scroll-mt-24 bg-[#100e09] py-12">
         <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <div className="relative mb-6 min-h-[220px] overflow-hidden rounded-3xl">
-            <Image src="/images/pr-terms.jpg" alt={text.termsAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+            <Image src="/images/neon/shield.webp" alt={text.termsAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           </div>
           <h2 className="font-display text-3xl font-semibold">{text.termsTitle}</h2>
           <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">{text.termsLede}</p>
@@ -398,7 +398,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{text.showLede}</p>
         <div className="mt-5 grid gap-4 md:grid-cols-2">
           {promoShows.map((item) => (
-            <article key={item.image} className="overflow-hidden rounded-3xl bg-[#1a160f]">
+            <article key={item.title.en} className="overflow-hidden rounded-3xl bg-[#1a160f]">
               <div className="relative aspect-[4/3]">
                 <Image src={item.image} alt={item.title[locale]} fill sizes="(min-width: 768px) 560px, 100vw" className="object-cover" />
               </div>
@@ -414,7 +414,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section id="responsible" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 pb-4 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/pr-responsible.jpg" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-[#100e09]/84" />
           <div className="relative grid gap-6 p-6 sm:p-10 lg:grid-cols-[auto_1fr] lg:items-start">
             <p className="flex h-16 w-16 items-center justify-center rounded-full border border-brass font-display text-lg font-semibold text-brass">{text.age}</p>
@@ -444,7 +444,7 @@ export function PromoView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/pr-close.jpg" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/pr.webp" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#070605] via-[#1a140c]/75 to-[#070605]/40" />
           <div className="relative flex min-h-[400px] flex-col items-center justify-center px-6 py-14 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

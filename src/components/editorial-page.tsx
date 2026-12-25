@@ -55,20 +55,20 @@ const bannerAlt: Record<string, { en: string; zh: string }> = {
 };
 
 const banners: Record<string, string> = {
-  [pagePaths.about]: "/images/promo-welcome.jpg",
-  [pagePaths.topLists]: "/images/promo-slots.jpg",
-  [pagePaths.sports]: "/images/cat-sports.jpg",
-  [pagePaths.games]: "/images/cat-slots.jpg",
-  [pagePaths.lottery]: "/images/cat-lottery.jpg",
-  [pagePaths.getStarted]: "/images/hero-casino.jpg",
-  [pagePaths.download]: "/images/app-phone.jpg",
-  [pagePaths.contact]: "/images/promo-vip.jpg",
-  [pagePaths.responsible]: "/images/cat-live.jpg",
-  [pagePaths.privacy]: "/images/promo-welcome.jpg",
-  [pagePaths.terms]: "/images/promo-slots.jpg",
-  [pagePaths.security]: "/images/dl-security.jpg",
-  [pagePaths.news]: "/images/hero-casino.jpg",
-  [pagePaths.faq]: "/images/cat-fast.jpg",
+  [pagePaths.about]: "/images/neon/gift.webp",
+  [pagePaths.topLists]: "/images/neon/reels.webp",
+  [pagePaths.sports]: "/images/neon/football.webp",
+  [pagePaths.games]: "/images/neon/reels.webp",
+  [pagePaths.lottery]: "/images/neon/lottery.webp",
+  [pagePaths.getStarted]: "/images/neon/home.webp",
+  [pagePaths.download]: "/images/neon/phone.webp",
+  [pagePaths.contact]: "/images/neon/vip.webp",
+  [pagePaths.responsible]: "/images/neon/dealer.webp",
+  [pagePaths.privacy]: "/images/neon/gift.webp",
+  [pagePaths.terms]: "/images/neon/reels.webp",
+  [pagePaths.security]: "/images/neon/shield.webp",
+  [pagePaths.news]: "/images/neon/home.webp",
+  [pagePaths.faq]: "/images/neon/dice.webp",
 };
 
 export function EditorialPage({ locale, copy, path }: { locale: Locale; copy: PageCopy; path: string }) {
@@ -77,7 +77,7 @@ export function EditorialPage({ locale, copy, path }: { locale: Locale; copy: Pa
     { name: dict.nav.home, path: pagePaths.home },
     { name: copy.title, path },
   ];
-  const image = banners[path] ?? "/images/hero-casino.jpg";
+  const image = banners[path] ?? "/images/neon/home.webp";
   const alt = bannerAlt[path]?.[locale] ?? copy.title;
   const guide = pageGuides[path];
   const guideFaq = guide?.faq.map((item) => ({ question: item.question[locale], answer: item.answer[locale] })) ?? [];

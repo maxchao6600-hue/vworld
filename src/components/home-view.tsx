@@ -11,7 +11,6 @@ import {
   promotions,
   reasons,
   recommended,
-  showcaseGames,
   sportCards,
   studioNames,
   vipPoints,
@@ -21,6 +20,13 @@ import type { Dictionary } from "@/i18n/types";
 import { formatDate } from "@/lib/dates";
 import { articlePath, localePath, pagePaths } from "@/lib/routes";
 
+const covers = [
+  [2, "Duo Fu Slot", "/slots"], [5, "BG Live", "/live"], [7, "V Power", "/slots"],
+  [12, "CMD368", "/sports"], [6, "Joker Gaming", "/slots"], [8, "UU Slots", "/slots"],
+  [1, "Pragmatic Play", "/slots"], [4, "JDB", "/slots"], [14, "JILI", "/slots"],
+  [9, "Playtech", "/slots"], [15, "Pegasus", "/slots"], [11, "Lion King", "/slots"],
+] as const;
+
 export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const home = dict.home;
   const featuredPromo = promotions[0];
@@ -28,48 +34,60 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
   return (
     <div>
-      <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6 sm:pt-8">
+      <section className="mx-auto w-full max-w-[1240px] px-4 pt-4 sm:px-6 sm:pt-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image
-            src="/images/hero-casino.jpg"
-            alt={home.heroAlt}
-            fill
-            priority
-            sizes="(min-width: 1240px) 1200px, 100vw"
-            className="object-cover object-[70%_center]"
-          />
-          <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/15" />
-          <div className="relative flex min-h-[460px] flex-col justify-end p-6 sm:min-h-[540px] sm:p-10 lg:max-w-2xl">
-            <p className="text-xs font-semibold tracking-[0.22em] text-brass uppercase">{home.kicker}</p>
-            <h1 className="mt-3 font-display text-4xl leading-tight font-semibold sm:text-6xl">{home.title}</h1>
-            <p className="mt-4 max-w-xl text-base leading-7 text-white/85">{home.lede}</p>
+          <div className="absolute inset-x-0 top-0 h-[230px] md:h-full">
+            <Image
+              src="/images/neon/home.webp"
+              alt=""
+              fill
+              preload
+              sizes="(max-width: 767px) 760px, 1440px"
+              className="object-cover object-[85%_center] md:object-[65%_center]"
+            />
+          </div>
+          <div className="absolute inset-0 bg-[linear-gradient(transparent_130px,#100819_230px)] md:bg-[linear-gradient(90deg,#100519ed_0%,#100519b0_38%,transparent_70%)]" />
+          <div className="relative flex min-h-[420px] flex-col justify-end px-5 pt-[204px] pb-6 md:min-h-[420px] md:max-w-[56%] md:justify-center md:p-8 lg:p-10">
+            <p className="flex items-center gap-3 text-xs font-bold tracking-[0.16em] text-brass uppercase">
+              <span className="h-1 w-10 rounded-full bg-linear-to-r from-cyan-400 via-fuchsia-500 to-yellow-300" />
+              {home.kicker}
+            </p>
+            <h1 className="mt-3 font-display text-3xl leading-[1.12] font-semibold tracking-tight text-balance sm:text-4xl lg:text-[52px]">
+              {locale === "zh" ? (
+                <>
+                  <span className="block">VWORLD</span>
+                  <span className="text-[clamp(1.4rem,7.3vw,3rem)]">{home.title.replace(/^VWORLD\s*/, "")}</span>
+                </>
+              ) : home.title}
+            </h1>
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-white/90 sm:text-base">{home.lede}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <GoldLink href={localePath(locale, pagePaths.getStarted)}>{dict.nav.register}</GoldLink>
-              <GhostLink href={localePath(locale, pagePaths.games)}>{home.playCta}</GhostLink>
+              <GoldLink href={localePath(locale, pagePaths.games)}>{home.playCta}</GoldLink>
+              <GhostLink href={localePath(locale, pagePaths.getStarted)}>{dict.nav.register}</GhostLink>
             </div>
+            <p className="mt-4 text-xs leading-5 text-white/75">
+              {locale === "zh" ? "18+ · 本站仅提供资讯，不接受投注。请先确认当地法律是否允许参与。" : "18+ · Information only. We do not accept bets. Check local laws before playing."}
+            </p>
           </div>
         </div>
       </section>
 
-      <HomeGuide locale={locale} />
-
-      <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
+      <section className="mx-auto w-full max-w-[1240px] px-4 py-8 sm:px-6">
         <h2 className="font-display text-2xl font-semibold sm:text-3xl">{home.categoriesTitle}</h2>
-        <div className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
+        <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           {categories.map((item) => (
             <Link key={item.id} href={localePath(locale, item.href)} className="group">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
+              <div className="relative aspect-[4/5] min-h-40 overflow-hidden rounded-2xl ring-1 ring-white/10 transition group-hover:ring-brass">
                 <Image
                   src={item.image}
-                  alt={item.title[locale]}
+                  alt=""
                   fill
-                  sizes="200px"
+                  sizes="(min-width: 1280px) 190px, (min-width: 768px) 32vw, 48vw"
                   className="object-cover transition duration-300 group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/15 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black via-black/10 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-3">
                   <p className="font-display text-sm font-semibold">{item.title[locale]}</p>
-                  <p className="mt-1 text-xs leading-5 text-white/75">{item.body[locale]}</p>
                 </div>
               </div>
             </Link>
@@ -80,24 +98,17 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
       <section className="bg-[#0c1016] py-12">
         <div className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <SectionHead title={home.gamesTitle} href={localePath(locale, pagePaths.games)} cta={home.viewAll} />
-          <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.showcaseNote}</p>
-          <div className="mt-5 flex snap-x gap-3 overflow-x-auto pb-2">
-            {showcaseGames.map((game) => {
-              const category = categories.find((item) => item.id === game.category);
-              return (
-                <Link key={game.image} href={localePath(locale, game.href)} className="w-40 shrink-0 snap-start sm:w-52">
-                  <div className="relative aspect-square overflow-hidden rounded-2xl">
-                    <Image src={game.image} alt={game.name[locale]} fill sizes="208px" className="object-cover" />
-                  </div>
-                  <p className="mt-2 text-[11px] font-semibold tracking-wide text-brass uppercase">{home.sampleBadge}</p>
-                  <p className="text-sm font-semibold">{game.name[locale]}</p>
-                  <p className="text-xs text-muted">{category?.title[locale]}</p>
-                </Link>
-              );
-            })}
+          <div className="mt-5 grid grid-cols-3 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+            {covers.map(([id, name, path]) => (
+              <Link key={id} href={localePath(locale, path)} className="relative aspect-[3/4] overflow-hidden rounded-xl ring-1 ring-white/10 hover:ring-brass">
+                <Image src={`/images/official/game-${id}.webp`} alt={name} fill sizes="(min-width: 1024px) 190px, 32vw" className="object-cover transition-transform duration-300 hover:scale-105" />
+              </Link>
+            ))}
           </div>
         </div>
       </section>
+
+      <HomeGuide locale={locale} />
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <SectionHead title={home.recommendedTitle} href={localePath(locale, pagePaths.games)} cta={home.explore} />
@@ -105,7 +116,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
         <div className="mt-5 grid gap-3 md:grid-cols-4">
           {recommended.map((item, index) => (
             <Link
-              key={item.image}
+              key={item.title.en}
               href={localePath(locale, item.href)}
               className={`group relative overflow-hidden rounded-3xl ${index === 0 ? "min-h-72 md:col-span-2 md:row-span-2 md:min-h-[460px]" : "min-h-52"}`}
             >
@@ -127,13 +138,13 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
           <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.liveLede}</p>
           <div className="mt-5 grid gap-3 lg:grid-cols-5">
             <div className="relative min-h-[280px] overflow-hidden rounded-3xl lg:col-span-3 lg:min-h-[460px]">
-              <Image src="/images/live-banner.jpg" alt={home.liveTitle} fill sizes="800px" className="object-cover" />
+              <Image src="/images/neon/lc.webp" alt={home.liveTitle} fill sizes="800px" className="object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
               <p className="absolute bottom-5 left-5 font-display text-2xl font-semibold">{home.liveTitle}</p>
             </div>
             <div className="grid gap-3 lg:col-span-2">
               {liveTables.map((table) => (
-                <Link key={table.image} href={localePath(locale, pagePaths.live)} className="grid grid-cols-[112px_1fr] overflow-hidden rounded-2xl bg-[#0c1016]">
+                <Link key={table.title.en} href={localePath(locale, pagePaths.live)} className="grid grid-cols-[112px_1fr] overflow-hidden rounded-2xl bg-[#0c1016]">
                   <div className="relative h-28">
                     <Image src={table.image} alt={table.title[locale]} fill sizes="112px" className="object-cover" />
                   </div>
@@ -149,7 +160,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
       </section>
 
       <section className="relative overflow-hidden py-12">
-        <Image src="/images/sports-banner.jpg" alt="" fill sizes="100vw" className="object-cover opacity-30" />
+        <Image src="/images/neon/sb.webp" alt="" fill sizes="100vw" className="object-cover opacity-30" />
         <div className="absolute inset-0 bg-[#07090d]/75" />
         <div className="relative mx-auto w-full max-w-[1240px] px-4 sm:px-6">
           <SectionHead title={home.sportsTitle} href={localePath(locale, pagePaths.sports)} cta={home.sportsCta} />
@@ -173,7 +184,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{home.fishingLede}</p>
         <div className="mt-5 grid gap-3 lg:grid-cols-5">
           <div className="relative min-h-[320px] overflow-hidden rounded-3xl lg:col-span-3">
-            <Image src="/images/fish-banner.jpg" alt={home.fishingTitle} fill sizes="800px" className="object-cover" />
+            <Image src="/images/neon/fg.webp" alt={home.fishingTitle} fill sizes="800px" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
             <p className="absolute bottom-5 left-5 text-[11px] font-semibold tracking-wide text-brass uppercase">{home.sampleBadge}</p>
           </div>
@@ -208,7 +219,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
             </Link>
             <div className="grid gap-3">
               {supportingPromos.map((item) => (
-                <Link key={item.image} href={localePath(locale, item.href)} className="grid overflow-hidden rounded-2xl bg-[#141922] sm:grid-cols-[180px_1fr]">
+                <Link key={item.title.en} href={localePath(locale, item.href)} className="grid overflow-hidden rounded-2xl bg-[#141922] sm:grid-cols-[180px_1fr]">
                   <div className="relative h-36 sm:h-full sm:min-h-32">
                     <Image src={item.image} alt={item.title[locale]} fill sizes="180px" className="object-cover" />
                   </div>
@@ -226,7 +237,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
-          <Image src="/images/experience-desk.jpg" alt={home.experienceTitle} fill sizes="640px" className="object-cover" />
+          <Image src="/images/neon/wheel.webp" alt={home.experienceTitle} fill sizes="640px" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{home.experienceTitle}</h2>
@@ -258,7 +269,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[280px_1fr_220px]">
         <div className="relative mx-auto aspect-[3/4] w-56">
-          <Image src="/images/app-phone.jpg" alt={home.appAlt} fill sizes="224px" className="object-contain" />
+          <Image src="/images/neon/phone.webp" alt="" fill sizes="224px" className="object-contain" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{home.appTitle}</h2>
@@ -268,14 +279,14 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
           </GoldLink>
         </div>
         <div className="relative hidden min-h-64 overflow-hidden rounded-3xl lg:block">
-          <Image src="/images/mobile-screen.jpg" alt="" fill sizes="220px" className="object-cover" />
+          <Image src="/images/neon/phone.webp" alt="" fill sizes="220px" className="object-cover" />
         </div>
       </section>
 
       <section className="bg-[#10140c] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] gap-6 px-4 sm:px-6 lg:grid-cols-2">
           <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-            <Image src="/images/vip-lounge.jpg" alt={home.vipTitle} fill sizes="640px" className="object-cover" />
+            <Image src="/images/neon/crown.webp" alt={home.vipTitle} fill sizes="640px" className="object-cover" />
           </div>
           <div className="flex flex-col justify-center">
             <h2 className="font-display text-3xl font-semibold">{home.vipTitle}</h2>
@@ -341,7 +352,7 @@ export function HomeView({ locale, dict }: { locale: Locale; dict: Dictionary })
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-14 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/cta-close.jpg" alt={home.closeAlt} fill sizes="1200px" className="object-cover object-center" />
+          <Image src="/images/neon/slot.webp" alt="" fill sizes="1200px" className="object-cover object-center" />
           <div className="absolute inset-0 bg-black/70" />
           <div className="relative flex min-h-[340px] flex-col items-center justify-center px-6 py-12 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{home.closeTitle}</h2>

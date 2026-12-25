@@ -14,7 +14,7 @@ export const fastScenes = [
   {
     id: "pair",
     theme: "dice" as const,
-    image: "/images/qg-feat-pair.jpg",
+    image: "/images/neon/green-dice.webp",
     href: "#dice",
     title: { en: "A pair of dice", zh: "一对骰子" } satisfies Copy,
     blurb: { en: "Two dice in motion. A scene study, not a released game.", zh: "两颗骰子在动。这是场景示意，不是已上线的游戏。" } satisfies Copy,
@@ -22,7 +22,7 @@ export const fastScenes = [
   {
     id: "stack",
     theme: "dice" as const,
-    image: "/images/qg-feat-stack.jpg",
+    image: "/images/neon/chips.webp",
     href: "#dice",
     title: { en: "Stacked dice", zh: "叠起的骰子" } satisfies Copy,
     blurb: { en: "Several dice piled together. No combination is scored here.", zh: "几颗骰子叠在一起。这里不算任何组合。" } satisfies Copy,
@@ -30,7 +30,7 @@ export const fastScenes = [
   {
     id: "hand",
     theme: "cards" as const,
-    image: "/images/qg-feat-hand.jpg",
+    image: "/images/neon/blackjack.webp",
     href: "#cards",
     title: { en: "Face-down hand", zh: "扣着的手牌" } satisfies Copy,
     blurb: { en: "Cards kept face down. The picture does not name a card game.", zh: "牌面朝下。这张图不点名任何纸牌游戏。" } satisfies Copy,
@@ -38,7 +38,7 @@ export const fastScenes = [
   {
     id: "spin",
     theme: "wheel" as const,
-    image: "/images/qg-feat-spin.jpg",
+    image: "/images/neon/wheel.webp",
     href: "#wheel",
     title: { en: "A small wheel", zh: "一只小转盘" } satisfies Copy,
     blurb: { en: "A compact wheel with blank segments. No result is marked.", zh: "分段留白的小转盘。没有标出结果。" } satisfies Copy,
@@ -46,7 +46,7 @@ export const fastScenes = [
   {
     id: "board",
     theme: "dice" as const,
-    image: "/images/qg-feat-board.jpg",
+    image: "/images/neon/controller.webp",
     href: "#dice",
     title: { en: "A settled roll", zh: "刚停下的一掷" } satisfies Copy,
     blurb: { en: "One die and a dark panel. Not a payout board.", zh: "一颗骰子和一块暗色面板。不是赔付板。" } satisfies Copy,
@@ -54,7 +54,7 @@ export const fastScenes = [
   {
     id: "tiles",
     theme: "numbers" as const,
-    image: "/images/qg-feat-tiles.jpg",
+    image: "/images/neon/tiles.webp",
     href: "#numbers",
     title: { en: "Number tiles", zh: "点数牌" } satisfies Copy,
     blurb: { en: "Tiles marked with dots, not printed odds.", zh: "牌面是圆点，不是印出来的赔率。" } satisfies Copy,
@@ -63,7 +63,7 @@ export const fastScenes = [
 
 export const fastDice = [
   {
-    image: "/images/qg-dice.jpg",
+    image: "/images/neon/dice.webp",
     wide: true,
     title: { en: "A classic pair", zh: "一对传统骰子" } satisfies Copy,
     body: {
@@ -72,7 +72,7 @@ export const fastDice = [
     } satisfies Copy,
   },
   {
-    image: "/images/qg-dice-multi.jpg",
+    image: "/images/neon/green-dice.webp",
     wide: false,
     title: { en: "More than a pair", zh: "不止两颗" } satisfies Copy,
     body: {
@@ -81,7 +81,7 @@ export const fastDice = [
     } satisfies Copy,
   },
   {
-    image: "/images/qg-dice-ui.jpg",
+    image: "/images/neon/dice.webp",
     wide: false,
     title: { en: "The same idea on a screen", zh: "屏幕上的同一种东西" } satisfies Copy,
     body: {
@@ -94,7 +94,7 @@ export const fastDice = [
 export const fastFormats = [
   {
     id: "cards",
-    image: "/images/qg-cards.jpg",
+    image: "/images/neon/blackjack.webp",
     title: { en: "A short card round", zh: "短局纸牌" } satisfies Copy,
     body: {
       en: "Some quick games deal a short hand and stop. Cards in this picture stay face down because no card title is confirmed.",
@@ -103,7 +103,7 @@ export const fastFormats = [
   },
   {
     id: "wheel",
-    image: "/images/qg-wheel.jpg",
+    image: "/images/neon/wheel.webp",
     title: { en: "A wheel with blank segments", zh: "分段留白的转盘" } satisfies Copy,
     body: {
       en: "A wheel stops on a segment. The segments here are blank on purpose. A result table is not published on this page.",
@@ -112,7 +112,7 @@ export const fastFormats = [
   },
   {
     id: "numbers",
-    image: "/images/qg-numbers.jpg",
+    image: "/images/neon/lottery.webp",
     title: { en: "Numbers without a chart", zh: "没有对照表的数字" } satisfies Copy,
     body: {
       en: "Number games put tiles or digits in front of you. The dots show the idea. They do not list a number game or a payout.",
@@ -161,7 +161,7 @@ export const fastMechanics = [
 
 export const fastExperiences = [
   {
-    image: "/images/qg-edit-round.jpg",
+    image: "/images/neon/wheel.webp",
     theme: "dice" as const,
     href: "#dice",
     title: { en: "A round that ends quickly", zh: "很快结束的一局" } satisfies Copy,
@@ -171,7 +171,7 @@ export const fastExperiences = [
     } satisfies Copy,
   },
   {
-    image: "/images/qg-edit-card.jpg",
+    image: "/images/neon/baccarat.webp",
     theme: "cards" as const,
     href: "#cards",
     title: { en: "Cards without a long shoe", zh: "不用长牌靴的牌" } satisfies Copy,
@@ -181,7 +181,7 @@ export const fastExperiences = [
     } satisfies Copy,
   },
   {
-    image: "/images/qg-edit-wheel.jpg",
+    image: "/images/neon/wheel.webp",
     theme: "wheel" as const,
     href: "#wheel",
     title: { en: "A wheel, not a full table", zh: "一只转盘，不是整张桌子" } satisfies Copy,
@@ -191,7 +191,7 @@ export const fastExperiences = [
     } satisfies Copy,
   },
   {
-    image: "/images/qg-edit-tiles.jpg",
+    image: "/images/neon/tiles.webp",
     theme: "numbers" as const,
     href: "#numbers",
     title: { en: "Numbers you can see at a glance", zh: "一眼能看见的数字" } satisfies Copy,

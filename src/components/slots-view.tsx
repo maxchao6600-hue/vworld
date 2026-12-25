@@ -106,7 +106,7 @@ export function SlotsView({ locale, dict }: { locale: Locale; dict: Dictionary }
       <JsonLd data={faqJsonLd(faqItems)} />
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/slot-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[center_45%]" />
+          <Image src="/images/neon/slot.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/25" />
           <div className="relative flex min-h-[480px] flex-col justify-end p-6 sm:min-h-[540px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -176,7 +176,7 @@ export function SlotsView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section className="mx-auto w-full max-w-[1240px] px-4 sm:px-6">
         <div className="relative min-h-[280px] overflow-hidden rounded-3xl">
-          <Image src="/images/slot-jackpot.jpg" alt={text.jackpotAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/chest.webp" alt={text.jackpotAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-black/65" />
           <div className="relative max-w-xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold">{text.jackpotTitle}</h2>
@@ -206,7 +206,7 @@ export function SlotsView({ locale, dict }: { locale: Locale; dict: Dictionary }
       <section className="bg-[#0c1016] py-12">
         <div className="mx-auto grid w-full max-w-[1240px] items-center gap-8 px-4 sm:px-6 lg:grid-cols-[220px_1fr]">
           <div className="relative mx-auto aspect-[3/4] w-48">
-            <Image src="/images/slot-phone.jpg" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
+            <Image src="/images/neon/phone.webp" alt={text.mobileAlt} fill sizes="192px" className="object-cover" />
           </div>
           <div>
             <h2 className="font-display text-3xl font-semibold">{text.mobileTitle}</h2>
@@ -264,7 +264,7 @@ export function SlotsView({ locale, dict }: { locale: Locale; dict: Dictionary }
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/slot-close.jpg" alt={text.closeAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/slot.webp" alt={text.closeAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-black/70" />
           <div className="relative flex min-h-[320px] flex-col items-center justify-center px-6 py-12 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

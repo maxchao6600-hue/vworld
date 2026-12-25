@@ -153,7 +153,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/dl-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[62%_center]" />
+          <Image src="/images/neon/dl.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-[#070605] from-8% via-[#070605]/72 via-40% to-transparent" />
           <div className="relative flex min-h-[500px] flex-col justify-end p-6 sm:min-h-[580px] sm:p-10 lg:max-w-2xl">
             <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />
@@ -174,7 +174,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
           <p className="mt-3 text-sm leading-7 text-muted">{text.experienceLede}</p>
         </div>
         <div className="relative min-h-[340px] overflow-hidden rounded-3xl">
-          <Image src="/images/dl-experience.jpg" alt={text.experienceAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+          <Image src="/images/neon/controller.webp" alt={text.experienceAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
         </div>
       </section>
 
@@ -184,7 +184,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
           <p className="mt-2 max-w-3xl text-sm leading-6 text-muted">{text.methodsLede}</p>
           <div className="mt-6 grid gap-4 lg:grid-cols-3">
             {downloadMethods.map((item) => (
-              <article key={item.image} className="overflow-hidden rounded-3xl bg-[#120f0c]">
+              <article key={item.title.en} className="overflow-hidden rounded-3xl bg-[#120f0c]">
                 <div className="relative mx-auto aspect-[3/4] max-w-[240px]">
                   <Image src={item.image} alt={item.title[locale]} fill sizes="240px" className="object-cover" />
                 </div>
@@ -201,7 +201,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section id="devices" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="relative mb-6 min-h-[240px] overflow-hidden rounded-3xl">
-          <Image src="/images/dl-devices.jpg" alt={text.devicesAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/phone.webp" alt={text.devicesAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
         </div>
         <h2 className="font-display text-3xl font-semibold">{text.devicesTitle}</h2>
         <p className="mt-2 max-w-2xl text-sm leading-6 text-muted">{text.devicesLede}</p>
@@ -235,7 +235,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section id="android" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-start gap-8 px-4 py-12 sm:px-6 lg:grid-cols-2">
         <div className="relative min-h-[300px] overflow-hidden rounded-3xl">
-          <Image src="/images/dl-guide.jpg" alt={text.androidAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
+          <Image src="/images/neon/controller.webp" alt={text.androidAlt} fill sizes="(min-width: 1024px) 640px, 100vw" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{text.androidTitle}</h2>
@@ -270,7 +270,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section id="security" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/dl-security.jpg" alt={text.securityAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.securityAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-[#070605]/82" />
           <div className="relative p-6 sm:p-10">
             <h2 className="max-w-2xl font-display text-3xl font-semibold">{text.securityTitle}</h2>
@@ -311,7 +311,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section id="features" className="mx-auto grid w-full max-w-[1240px] scroll-mt-24 items-start gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_1fr]">
         <div className="relative min-h-[280px] overflow-hidden rounded-3xl lg:sticky lg:top-24">
-          <Image src="/images/dl-features.jpg" alt={text.featuresAlt} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
+          <Image src="/images/neon/controller.webp" alt={text.featuresAlt} fill sizes="(min-width: 1024px) 560px, 100vw" className="object-cover" />
         </div>
         <div>
           <h2 className="font-display text-3xl font-semibold">{text.featuresTitle}</h2>
@@ -351,7 +351,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section id="responsible" className="mx-auto w-full max-w-[1240px] scroll-mt-24 px-4 pb-4 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/dl-responsible.jpg" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/shield.webp" alt={text.responsibleAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-[#0c0a08]/86" />
           <div className="relative grid gap-6 p-6 sm:p-10 lg:grid-cols-[auto_1fr]">
             <p className="flex h-16 w-16 items-center justify-center rounded-full border border-brass font-display text-lg font-semibold text-brass">{text.age}</p>
@@ -387,7 +387,7 @@ export function DownloadView({ locale, dict }: { locale: Locale; dict: Dictionar
 
       <section className="mx-auto w-full max-w-[1240px] px-4 pb-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/dl-close.jpg" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
+          <Image src="/images/neon/dl.webp" alt={text.closeAlt} fill sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-[#070605] via-[#1a1408]/78 to-[#070605]/40" />
           <div className="relative flex min-h-[400px] flex-col items-center justify-center px-6 py-14 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>

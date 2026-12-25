@@ -6,14 +6,14 @@ import { promoGuides, promoTopics, type PromoTopic } from "@/content/promo-lobby
 import type { Locale } from "@/i18n/locales";
 
 const categoryArt: { id: PromoTopic; image: string }[] = [
-  { id: "welcome", image: "/images/pr-cat-welcome.jpg" },
-  { id: "slots", image: "/images/pr-cat-slots.jpg" },
-  { id: "live", image: "/images/pr-cat-live.jpg" },
-  { id: "sports", image: "/images/pr-cat-sports.jpg" },
-  { id: "fishing", image: "/images/pr-cat-fishing.jpg" },
-  { id: "fast", image: "/images/pr-cat-fast.jpg" },
-  { id: "vip", image: "/images/pr-cat-vip.jpg" },
-  { id: "season", image: "/images/pr-cat-season.jpg" },
+  { id: "welcome", image: "/images/neon/gift.webp" },
+  { id: "slots", image: "/images/neon/reels.webp" },
+  { id: "live", image: "/images/neon/dealer.webp" },
+  { id: "sports", image: "/images/neon/football.webp" },
+  { id: "fishing", image: "/images/neon/koi.webp" },
+  { id: "fast", image: "/images/neon/dice.webp" },
+  { id: "vip", image: "/images/neon/crown.webp" },
+  { id: "season", image: "/images/neon/gems.webp" },
 ];
 
 export function PromoLobby({

@@ -12,7 +12,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { articlePath, localePath, pagePaths } from "@/lib/routes";
 import { breadcrumbJsonLd } from "@/lib/structured-data";
 
-const covers = ["/images/hero-casino.jpg", "/images/cat-slots.jpg", "/images/cat-live.jpg", "/images/cat-sports.jpg", "/images/cat-fishing.jpg"];
+const covers = ["/images/neon/home.webp", "/images/neon/reels.webp", "/images/neon/dealer.webp", "/images/neon/football.webp", "/images/neon/koi.webp"];
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -34,7 +34,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
     <section className="mx-auto w-full max-w-[1240px] px-4 py-6 sm:px-6">
       <JsonLd data={breadcrumbJsonLd(locale, crumbs)} />
       <header className="relative overflow-hidden rounded-3xl border border-line">
-        <Image src="/images/promo-welcome.jpg" alt={locale === "zh" ? "新闻页上的暗金迎宾画面" : "A dark gold welcome scene on the news page"} fill priority sizes="1200px" className="object-cover" />
+        <Image src="/images/neon/gift.webp" alt={locale === "zh" ? "新闻页上的暗金迎宾画面" : "A dark gold welcome scene on the news page"} fill priority sizes="1200px" className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/65 to-black/20" />
         <div className="relative flex min-h-[280px] flex-col justify-end p-6 sm:p-10">
           <Breadcrumbs locale={locale} label={dict.ui.breadcrumb} items={crumbs} />

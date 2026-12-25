@@ -6,42 +6,42 @@ export const categories = [
   {
     id: "slots",
     href: "/slots",
-    image: "/images/cat-slots.jpg",
+    image: "/images/neon/dragon.webp",
     title: { en: "Online Slots", zh: "老虎机" } satisfies Copy,
     body: { en: "Reel games, grouped on their own floor.", zh: "转轮游戏，单独成区。" } satisfies Copy,
   },
   {
     id: "live",
     href: "/live",
-    image: "/images/cat-live.jpg",
+    image: "/images/neon/dealer.webp",
     title: { en: "Live Casino", zh: "真人娱乐场" } satisfies Copy,
     body: { en: "Tables hosted by a dealer.", zh: "荷官主持的桌台。" } satisfies Copy,
   },
   {
     id: "sports",
     href: "/sports",
-    image: "/images/cat-sports.jpg",
+    image: "/images/neon/football.webp",
     title: { en: "Sports", zh: "体育" } satisfies Copy,
     body: { en: "Match and outright markets.", zh: "赛事与冠军盘口。" } satisfies Copy,
   },
   {
     id: "fishing",
     href: "/fishing",
-    image: "/images/cat-fishing.jpg",
+    image: "/images/neon/koi.webp",
     title: { en: "Fishing Games", zh: "捕鱼" } satisfies Copy,
     body: { en: "Arcade fishing, title by title.", zh: "街机捕鱼，逐款查看。" } satisfies Copy,
   },
   {
     id: "fast",
     href: "/fast-games",
-    image: "/images/cat-fast.jpg",
+    image: "/images/neon/dice.webp",
     title: { en: "Fast Games", zh: "快速游戏" } satisfies Copy,
     body: { en: "Short rounds for a quick session.", zh: "短局，适合快速开一局。" } satisfies Copy,
   },
   {
     id: "lottery",
     href: "/lottery",
-    image: "/images/cat-lottery.jpg",
+    image: "/images/neon/lottery.webp",
     title: { en: "Lottery", zh: "彩票" } satisfies Copy,
     body: { en: "Number draws, including 4D-style play.", zh: "数字开奖，包括四位数字玩法。" } satisfies Copy,
   },
@@ -50,14 +50,14 @@ export const categories = [
 export type CategoryId = (typeof categories)[number]["id"];
 
 export const showcaseGames = [
-  { name: { en: "Dragon Reels", zh: "龙纹转轮" }, category: "slots", image: "/images/game-dragon.jpg", href: "/slots" },
-  { name: { en: "Jade Vault", zh: "翠玉宝库" }, category: "slots", image: "/images/game-jade.jpg", href: "/slots" },
-  { name: { en: "High Card Room", zh: "高牌厅" }, category: "live", image: "/images/game-cards.jpg", href: "/live" },
-  { name: { en: "Night Wheel", zh: "夜色轮盘" }, category: "live", image: "/images/game-roulette.jpg", href: "/live" },
-  { name: { en: "Koi Tide", zh: "锦鲤潮" }, category: "fishing", image: "/images/game-koi.jpg", href: "/fishing" },
-  { name: { en: "Floodlight", zh: "球场灯光" }, category: "sports", image: "/images/game-football.jpg", href: "/sports" },
-  { name: { en: "Two Dice", zh: "双骰" }, category: "fast", image: "/images/game-dice.jpg", href: "/fast-games" },
-  { name: { en: "Four Balls", zh: "四球" }, category: "lottery", image: "/images/game-lottery.jpg", href: "/lottery" },
+  { name: { en: "Dragon Reels", zh: "龙纹转轮" }, category: "slots", image: "/images/neon/dragon.webp", href: "/slots" },
+  { name: { en: "Jade Vault", zh: "翠玉宝库" }, category: "slots", image: "/images/neon/tiles.webp", href: "/slots" },
+  { name: { en: "High Card Room", zh: "高牌厅" }, category: "live", image: "/images/neon/dealer.webp", href: "/live" },
+  { name: { en: "Night Wheel", zh: "夜色轮盘" }, category: "live", image: "/images/neon/wheel.webp", href: "/live" },
+  { name: { en: "Koi Tide", zh: "锦鲤潮" }, category: "fishing", image: "/images/neon/koi.webp", href: "/fishing" },
+  { name: { en: "Floodlight", zh: "球场灯光" }, category: "sports", image: "/images/neon/football.webp", href: "/sports" },
+  { name: { en: "Two Dice", zh: "双骰" }, category: "fast", image: "/images/neon/dice.webp", href: "/fast-games" },
+  { name: { en: "Four Balls", zh: "四球" }, category: "lottery", image: "/images/neon/lottery.webp", href: "/lottery" },
 ] as const;
 
 export const studioNames = [
@@ -73,7 +73,7 @@ export const studioNames = [
 
 export const promotions = [
   {
-    image: "/images/promo-welcome.jpg",
+    image: "/images/neon/gift.webp",
     href: "/promotions",
     title: { en: "Welcome path", zh: "欢迎路径" } satisfies Copy,
     body: {
@@ -82,7 +82,7 @@ export const promotions = [
     } satisfies Copy,
   },
   {
-    image: "/images/promo-slots.jpg",
+    image: "/images/neon/lion.webp",
     href: "/slots",
     title: { en: "Slot floor", zh: "老虎机区" } satisfies Copy,
     body: {
@@ -91,7 +91,7 @@ export const promotions = [
     } satisfies Copy,
   },
   {
-    image: "/images/promo-vip.jpg",
+    image: "/images/neon/crown.webp",
     href: "/vip",
     title: { en: "Member desk", zh: "会员席" } satisfies Copy,
     body: {
@@ -100,7 +100,7 @@ export const promotions = [
     } satisfies Copy,
   },
   {
-    image: "/images/promo-limits.jpg",
+    image: "/images/neon/shield.webp",
     href: "/responsible-gaming",
     title: { en: "Read the limit first", zh: "先读限额" } satisfies Copy,
     body: {
@@ -112,7 +112,7 @@ export const promotions = [
 
 export const reasons = [
   {
-    image: "/images/why-floors.jpg",
+    image: "/images/neon/tiles.webp",
     title: { en: "Separate floors", zh: "分区清楚" } satisfies Copy,
     body: {
       en: "Slots, live tables, sports, fishing, fast games, and lottery are separate areas.",
@@ -120,7 +120,7 @@ export const reasons = [
     } satisfies Copy,
   },
   {
-    image: "/images/why-phone.jpg",
+    image: "/images/neon/phone.webp",
     title: { en: "Wide screen and phone", zh: "宽屏和手机" } satisfies Copy,
     body: {
       en: "The public platform describes access from a browser and from Android and iOS.",
@@ -128,7 +128,7 @@ export const reasons = [
     } satisfies Copy,
   },
   {
-    image: "/images/why-variety.jpg",
+    image: "/images/neon/wheel.webp",
     title: { en: "More than one kind of play", zh: "不止一种玩法" } satisfies Copy,
     body: {
       en: "Reels, dealer tables, markets, arcade fishing, short rounds, and number draws sit in one lobby.",
@@ -136,7 +136,7 @@ export const reasons = [
     } satisfies Copy,
   },
   {
-    image: "/images/why-limit.jpg",
+    image: "/images/neon/shield.webp",
     title: { en: "A limit before the first stake", zh: "下注前先设限额" } satisfies Copy,
     body: {
       en: "This is gambling. Confirm your age and set a loss limit before a session starts.",
@@ -147,25 +147,25 @@ export const reasons = [
 
 export const recommended = [
   {
-    image: "/images/rec-reels.jpg",
+    image: "/images/neon/dragon.webp",
     href: "/slots",
     title: { en: "Reel study", zh: "转轮示意" } satisfies Copy,
     body: { en: "A larger look at the slots floor.", zh: "老虎机分区的大图。" } satisfies Copy,
   },
   {
-    image: "/images/rec-table.jpg",
+    image: "/images/neon/dealer.webp",
     href: "/live",
     title: { en: "Table study", zh: "桌台示意" } satisfies Copy,
     body: { en: "Felt and gold light for live tables.", zh: "真人桌台的毡面与金光。" } satisfies Copy,
   },
   {
-    image: "/images/rec-court.jpg",
+    image: "/images/neon/basketball.webp",
     href: "/sports",
     title: { en: "Court study", zh: "球场示意" } satisfies Copy,
     body: { en: "A sports floor, without a fixture.", zh: "体育分区，不是某一场比赛。" } satisfies Copy,
   },
   {
-    image: "/images/rec-reef.jpg",
+    image: "/images/neon/shark.webp",
     href: "/fishing",
     title: { en: "Reef study", zh: "浅礁示意" } satisfies Copy,
     body: { en: "Color for the fishing floor.", zh: "捕鱼分区的色彩。" } satisfies Copy,
@@ -174,17 +174,17 @@ export const recommended = [
 
 export const liveTables = [
   {
-    image: "/images/live-baccarat.jpg",
+    image: "/images/neon/baccarat.webp",
     title: { en: "Baccarat", zh: "百家乐" } satisfies Copy,
     body: { en: "A dealer-hosted card table, when the product lists it.", zh: "荷官主持的牌桌，以产品挂出为准。" } satisfies Copy,
   },
   {
-    image: "/images/live-blackjack.jpg",
+    image: "/images/neon/blackjack.webp",
     title: { en: "Blackjack", zh: "二十一点" } satisfies Copy,
     body: { en: "A card table of this type, when it is offered.", zh: "这类牌桌，在产品提供时才开放。" } satisfies Copy,
   },
   {
-    image: "/images/live-wheel.jpg",
+    image: "/images/neon/wheel.webp",
     title: { en: "Roulette", zh: "轮盘" } satisfies Copy,
     body: { en: "A wheel table, when the live floor includes it.", zh: "轮盘桌，在真人区包含它时才开放。" } satisfies Copy,
   },
@@ -192,31 +192,31 @@ export const liveTables = [
 
 export const sportCards = [
   {
-    image: "/images/sport-football.jpg",
+    image: "/images/neon/football.webp",
     title: { en: "Football", zh: "足球" } satisfies Copy,
   },
   {
-    image: "/images/sport-basketball.jpg",
+    image: "/images/neon/basketball.webp",
     title: { en: "Basketball", zh: "篮球" } satisfies Copy,
   },
   {
-    image: "/images/sport-tennis.jpg",
+    image: "/images/neon/tennis.webp",
     title: { en: "Tennis", zh: "网球" } satisfies Copy,
   },
   {
-    image: "/images/sport-badminton.jpg",
+    image: "/images/neon/badminton.webp",
     title: { en: "Badminton", zh: "羽毛球" } satisfies Copy,
   },
 ] as const;
 
 export const fishingCards = [
   {
-    image: "/images/fish-reef.jpg",
+    image: "/images/neon/koi.webp",
     title: { en: "Shallow reef", zh: "浅礁" } satisfies Copy,
     body: { en: "Design sample for the fishing floor.", zh: "捕鱼分区的设计示意。" } satisfies Copy,
   },
   {
-    image: "/images/fish-deep.jpg",
+    image: "/images/neon/shark.webp",
     title: { en: "Deep water", zh: "深水" } satisfies Copy,
     body: { en: "Design sample, not a released title.", zh: "设计示意，不是已上线的游戏名。" } satisfies Copy,
   },
@@ -261,7 +261,7 @@ export const vipPoints = [
   },
 ] as const;
 
-export const newsCovers = ["/images/news-map.jpg", "/images/news-read.jpg", "/images/news-limit.jpg"] as const;
+export const newsCovers = ["/images/neon/chest.webp", "/images/neon/phone.webp", "/images/neon/shield.webp"] as const;
 
 export function categoryById(id: string) {
   return categories.find((item) => item.id === id);

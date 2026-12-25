@@ -106,7 +106,7 @@ export function SportsView({ locale, dict }: { locale: Locale; dict: Dictionary 
       <JsonLd data={faqJsonLd(faqItems)} />
       <section className="mx-auto w-full max-w-[1240px] px-4 pt-6 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/sb-hero.jpg" alt={text.heroAlt} fill priority sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[center_45%]" />
+          <Image src="/images/neon/sb.webp" alt="" fill preload sizes="(min-width: 1240px) 1200px, 100vw" className="object-cover object-[72%_center] lg:object-[65%_center]" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/80 to-black/45" />
           <div className="relative grid min-h-[520px] items-end gap-6 p-6 sm:min-h-[580px] sm:p-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
             <div>
@@ -230,7 +230,7 @@ export function SportsView({ locale, dict }: { locale: Locale; dict: Dictionary 
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/sb-live.jpg" alt={text.liveAlt} fill sizes="1200px" className="object-cover object-[center_40%]" />
+          <Image src="/images/neon/football.webp" alt={text.liveAlt} fill sizes="1200px" className="object-cover object-[center_40%]" />
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/75 to-black/30" />
           <div className="relative grid min-h-[420px] items-end gap-6 p-6 sm:p-10 lg:grid-cols-2 lg:items-center">
             <div>
@@ -290,7 +290,7 @@ export function SportsView({ locale, dict }: { locale: Locale; dict: Dictionary 
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/sp-responsible.jpg" alt={text.responsibleAlt} fill sizes="1200px" className="object-cover" />
+          <Image src="/images/neon/whistle.webp" alt={text.responsibleAlt} fill sizes="1200px" className="object-cover" />
           <div className="absolute inset-0 bg-black/75" />
           <div className="relative max-w-xl p-6 sm:p-10">
             <h2 className="font-display text-3xl font-semibold">{text.responsibleTitle}</h2>
@@ -311,7 +311,7 @@ export function SportsView({ locale, dict }: { locale: Locale; dict: Dictionary 
 
       <section className="mx-auto w-full max-w-[1240px] px-4 py-12 sm:px-6">
         <div className="relative overflow-hidden rounded-3xl">
-          <Image src="/images/sb-close.jpg" alt={text.closeAlt} fill sizes="1200px" className="object-cover object-[center_40%]" />
+          <Image src="/images/neon/sb.webp" alt={text.closeAlt} fill sizes="1200px" className="object-cover object-[center_40%]" />
           <div className="absolute inset-0 bg-black/70" />
           <div className="relative flex min-h-[320px] flex-col items-center justify-center px-6 py-12 text-center">
             <h2 className="max-w-xl font-display text-3xl font-semibold sm:text-5xl">{text.closeTitle}</h2>
