@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { StaticImage as Image } from "@/components/static-image";
 import { useMemo, useState } from "react";
 import { slotPreviews, slotThemes, type SlotTheme } from "@/content/slots-lobby";
 import type { Locale } from "@/i18n/locales";

@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import { StaticImage as Image } from "@/components/static-image";
 import { useMemo, useState } from "react";
 import { fastScenes, fastThemes, type FastTheme } from "@/content/fast-lobby";
 import type { Locale } from "@/i18n/locales";

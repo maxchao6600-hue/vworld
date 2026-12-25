@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { StaticImage as Image } from "@/components/static-image";
 import Link from "next/link";
 import { articles } from "@/content/articles";
 import { HomeGuide } from "@/components/home-guide";
