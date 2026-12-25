@@ -7,7 +7,8 @@ const nextConfig: NextConfig = {
     globalNotFound: true,
   },
   images: {
-    formats: ["image/avif", "image/webp"],
+    // Serve precompressed assets directly on Cloudflare Workers.
+    unoptimized: true,
   },
   turbopack: {
     rules: {
